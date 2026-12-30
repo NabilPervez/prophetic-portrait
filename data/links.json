@@ -1,2862 +1,3857 @@
 {
  "adab:1046": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:1043",
+  "number": "1043",
   "old": ""
  },
  "adab:1056": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:1053",
+  "number": "1053",
   "old": ""
  },
  "adab:1142": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:1139",
+  "number": "1139",
   "old": ""
  },
  "adab:1157": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:1154",
+  "number": "1154",
   "old": ""
  },
  "adab:1158": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:1155",
+  "number": "1155",
   "old": ""
  },
  "adab:1166": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:1163",
+  "number": "1163",
   "old": ""
  },
  "adab:1179": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:1176",
+  "number": "1176",
   "old": ""
  },
  "adab:1186": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:1183",
+  "number": "1183",
   "old": ""
  },
  "adab:120": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:120",
+  "number": "120",
   "old": ""
  },
  "adab:1208": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab/50/1",
+  "number": "1205",
   "old": ""
  },
  "adab:1209": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab/50/2",
+  "number": "1206",
   "old": ""
  },
  "adab:1214": {
-  "score": 0,
-  "ref": null,
+  "score": 0.99,
+  "path": "adab/50/7",
+  "number": "1211",
   "old": ""
  },
  "adab:1298": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab/55/14",
+  "number": "1295",
   "old": ""
  },
  "adab:1318": {
-  "score": 0,
-  "ref": null,
+  "score": 0.945,
+  "path": "adab/56/11",
+  "number": "1315",
   "old": ""
  },
  "adab:156": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:156",
+  "number": "156",
   "old": ""
  },
  "adab:158": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:158",
+  "number": "158",
   "old": ""
  },
  "adab:232": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:232",
+  "number": "232",
   "old": ""
  },
  "adab:243": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:243",
+  "number": "243",
   "old": ""
  },
  "adab:250": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:250",
+  "number": "250",
   "old": ""
  },
  "adab:251": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:251",
+  "number": "251",
   "old": ""
  },
  "adab:255": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:255",
+  "number": "255",
   "old": ""
  },
  "adab:265": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab/14#6",
+  "number": "265",
   "old": ""
  },
  "adab:268": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab/14#9",
+  "number": "268",
   "old": ""
  },
  "adab:269": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab/14#10",
+  "number": "269",
   "old": ""
  },
  "adab:278": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab/14#19",
+  "number": "277",
   "old": ""
  },
  "adab:279": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab/14#20",
+  "number": "278",
   "old": ""
  },
  "adab:304": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab/14#45",
+  "number": "303",
   "old": ""
  },
  "adab:322": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:321",
+  "number": "321",
   "old": ""
  },
  "adab:364": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:362",
+  "number": "362",
   "old": ""
  },
  "adab:366": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:364",
+  "number": "364",
   "old": ""
  },
  "adab:370": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:368",
+  "number": "368",
   "old": ""
  },
  "adab:378": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:376",
+  "number": "376",
   "old": ""
  },
  "adab:432": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:430",
+  "number": "430",
   "old": ""
  },
  "adab:439": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:437",
+  "number": "437",
   "old": ""
  },
  "adab:452": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:450",
+  "number": "450",
   "old": ""
  },
  "adab:460": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:458",
+  "number": "458",
   "old": ""
  },
  "adab:464": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:462",
+  "number": "462",
   "old": ""
  },
  "adab:512": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:510",
+  "number": "510",
   "old": ""
  },
  "adab:514": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:512",
+  "number": "512",
   "old": ""
  },
  "adab:522": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:520",
+  "number": "520",
   "old": ""
  },
  "adab:540": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:538",
+  "number": "538",
   "old": ""
  },
  "adab:542": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:540",
+  "number": "540",
   "old": ""
  },
  "adab:543": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:541",
+  "number": "541",
   "old": ""
  },
  "adab:573": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:571",
+  "number": "571",
   "old": ""
  },
  "adab:612": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:610",
+  "number": "610",
   "old": ""
  },
  "adab:613": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:611",
+  "number": "611",
   "old": ""
  },
  "adab:623": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:621",
+  "number": "621",
   "old": ""
  },
  "adab:681": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:679",
+  "number": "679",
   "old": ""
  },
  "adab:685": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:683",
+  "number": "683",
   "old": ""
  },
  "adab:688": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:686",
+  "number": "686",
   "old": ""
  },
  "adab:697": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:695",
+  "number": "695",
   "old": ""
  },
  "adab:756": {
-  "score": 0,
-  "ref": null,
+  "score": 0.989,
+  "path": "adab:754",
+  "number": "754",
   "old": ""
  },
  "adab:787": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:785",
+  "number": "785",
   "old": ""
  },
  "adab:794": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:792",
+  "number": "792",
   "old": ""
  },
  "adab:802": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:800",
+  "number": "800",
   "old": ""
  },
  "adab:849": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:847",
+  "number": "847",
   "old": ""
  },
  "adab:85": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:85",
+  "number": "85",
   "old": ""
  },
  "adab:854": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:852",
+  "number": "852",
   "old": ""
  },
  "adab:869": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:867",
+  "number": "867",
   "old": ""
  },
  "adab:871": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:869",
+  "number": "869",
   "old": ""
  },
  "adab:880": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:878",
+  "number": "878",
   "old": ""
  },
  "adab:91": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:91",
+  "number": "91",
   "old": ""
  },
  "adab:915": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:913",
+  "number": "913",
   "old": ""
  },
  "adab:948": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:946",
+  "number": "946",
   "old": ""
  },
  "adab:949": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:947",
+  "number": "947",
   "old": ""
  },
  "adab:954": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "adab:952",
+  "number": "952",
   "old": ""
  },
  "bukhari:1119": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:1119"
+  "score": 1.0,
+  "path": "bukhari:1119",
+  "number": "1119",
+  "old": "bukhari:1119",
+  "book": "Shortening the Prayers (At-Taqseer)"
  },
  "bukhari:1132": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:1132"
+  "score": 1.0,
+  "path": "bukhari:1132",
+  "number": "1132",
+  "old": "bukhari:1132",
+  "book": "Prayer at Night (Tahajjud)"
  },
  "bukhari:1133": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:1133"
+  "score": 0.895,
+  "path": "bukhari:1133",
+  "number": "1133",
+  "old": "bukhari:1133",
+  "book": "Prayer at Night (Tahajjud)"
  },
  "bukhari:1135": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:1135"
+  "score": 1.0,
+  "path": "bukhari:1135",
+  "number": "1135",
+  "old": "bukhari:1135",
+  "book": "Prayer at Night (Tahajjud)"
  },
  "bukhari:1136": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:1136"
+  "score": 1.0,
+  "path": "bukhari:1136",
+  "number": "1136",
+  "old": "bukhari:1136",
+  "book": "Prayer at Night (Tahajjud)"
  },
  "bukhari:1141": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:1141"
+  "score": 1.0,
+  "path": "bukhari:1141",
+  "number": "1141",
+  "old": "bukhari:1141",
+  "book": "Prayer at Night (Tahajjud)"
  },
  "bukhari:1146": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:1146"
+  "score": 1.0,
+  "path": "bukhari:1146",
+  "number": "1146",
+  "old": "bukhari:1146",
+  "book": "Prayer at Night (Tahajjud)"
  },
  "bukhari:1148": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:1148"
+  "score": 1.0,
+  "path": "bukhari:1148",
+  "number": "1148",
+  "old": "bukhari:1148",
+  "book": "Prayer at Night (Tahajjud)"
  },
  "bukhari:1160": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:1160"
+  "score": 1.0,
+  "path": "bukhari:1160",
+  "number": "1160",
+  "old": "bukhari:1160",
+  "book": "Prayer at Night (Tahajjud)"
  },
  "bukhari:1161": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:1161"
+  "score": 0.974,
+  "path": "bukhari:1161",
+  "number": "1161",
+  "old": "bukhari:1161",
+  "book": "Prayer at Night (Tahajjud)"
  },
  "bukhari:1198": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:1198"
+  "score": 1.0,
+  "path": "bukhari:1198",
+  "number": "1198",
+  "old": "bukhari:1198",
+  "book": "Actions while Praying"
  },
  "bukhari:1205": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:1205"
+  "score": 1.0,
+  "path": "bukhari:1205",
+  "number": "1205",
+  "old": "bukhari:1205",
+  "book": "Actions while Praying"
  },
  "bukhari:1277": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:1277"
+  "score": 1.0,
+  "path": "bukhari:1277",
+  "number": "1277",
+  "old": "bukhari:1277",
+  "book": "Funerals (Al-Janaa'iz)"
  },
  "bukhari:1283": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:1283"
+  "score": 1.0,
+  "path": "bukhari:1283",
+  "number": "1283",
+  "old": "bukhari:1283",
+  "book": "Funerals (Al-Janaa'iz)"
  },
  "bukhari:1303": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:1303"
+  "score": 0.968,
+  "path": "bukhari:1303",
+  "number": "1303",
+  "old": "bukhari:1303",
+  "book": "Funerals (Al-Janaa'iz)"
  },
  "bukhari:1337": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:1337"
+  "score": 0.977,
+  "path": "bukhari:1337",
+  "number": "1337",
+  "old": "bukhari:1337",
+  "book": "Funerals (Al-Janaa'iz)"
  },
  "bukhari:1389": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:1389"
+  "score": 1.0,
+  "path": "bukhari:1389",
+  "number": "1389",
+  "old": "bukhari:1389",
+  "book": "Funerals (Al-Janaa'iz)"
  },
  "bukhari:1430": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:1430"
+  "score": 1.0,
+  "path": "bukhari:1430",
+  "number": "1430",
+  "old": "bukhari:1430",
+  "book": "Obligatory Charity Tax (Zakat)"
  },
  "bukhari:1502": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:1502"
+  "score": 1.0,
+  "path": "bukhari:1502",
+  "number": "1502",
+  "old": "bukhari:1502",
+  "book": "Obligatory Charity Tax (Zakat)"
  },
  "bukhari:1753": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:1753"
+  "score": 0.994,
+  "path": "bukhari:1753",
+  "number": "1753",
+  "old": "bukhari:1753",
+  "book": "Hajj (Pilgrimage)"
  },
  "bukhari:1800": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:1800"
+  "score": 1.0,
+  "path": "bukhari:1800",
+  "number": "1800",
+  "old": "bukhari:1800",
+  "book": "`Umrah (Minor pilgrimage)"
  },
  "bukhari:183": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:183"
+  "score": 0.998,
+  "path": "bukhari:183",
+  "number": "183",
+  "old": "bukhari:183",
+  "book": "Ablutions (Wudu')"
  },
  "bukhari:1831": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:1831"
+  "score": 1.0,
+  "path": "bukhari:1831",
+  "number": "1831",
+  "old": "bukhari:1831",
+  "book": "Penalty of Hunting while on Pilgrimage"
  },
  "bukhari:1886": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:1886"
+  "score": 1.0,
+  "path": "bukhari:1886",
+  "number": "1886",
+  "old": "bukhari:1886",
+  "book": "Virtues of Madinah"
  },
  "bukhari:1887": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:1887"
+  "score": 1.0,
+  "path": "bukhari:1887",
+  "number": "1887",
+  "old": "bukhari:1887",
+  "book": "Virtues of Madinah"
  },
  "bukhari:190": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:190"
+  "score": 1.0,
+  "path": "bukhari:190",
+  "number": "190",
+  "old": "bukhari:190",
+  "book": "Ablutions (Wudu')"
  },
  "bukhari:1936": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:1936"
+  "score": 1.0,
+  "path": "bukhari:1936",
+  "number": "1936",
+  "old": "bukhari:1936",
+  "book": "Fasting"
  },
  "bukhari:1973": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:1973"
+  "score": 1.0,
+  "path": "bukhari:1973",
+  "number": "1973",
+  "old": "bukhari:1973",
+  "book": "Fasting"
  },
  "bukhari:198": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:198"
+  "score": 1.0,
+  "path": "bukhari:198",
+  "number": "198",
+  "old": "bukhari:198",
+  "book": "Ablutions (Wudu')"
  },
  "bukhari:2013": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:2013"
+  "score": 1.0,
+  "path": "bukhari:2013",
+  "number": "2013",
+  "old": "bukhari:2013",
+  "book": "Praying at Night in Ramadaan (Taraweeh)"
  },
  "bukhari:2093": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:2093"
+  "score": 1.0,
+  "path": "bukhari:2093",
+  "number": "2093",
+  "old": "bukhari:2093",
+  "book": "Sales and Trade"
  },
  "bukhari:2105": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:2105"
+  "score": 0.989,
+  "path": "bukhari:2105",
+  "number": "2105",
+  "old": "bukhari:2105",
+  "book": "Sales and Trade"
  },
  "bukhari:2122": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:2122"
+  "score": 1.0,
+  "path": "bukhari:2122",
+  "number": "2122",
+  "old": "bukhari:2122",
+  "book": "Sales and Trade"
  },
  "bukhari:2125": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:2125"
+  "score": 0.981,
+  "path": "bukhari:2125",
+  "number": "2125",
+  "old": "bukhari:2125",
+  "book": "Sales and Trade"
  },
  "bukhari:2235": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:2235"
+  "score": 1.0,
+  "path": "bukhari:2235",
+  "number": "2235",
+  "old": "bukhari:2235",
+  "book": "Sales and Trade"
  },
  "bukhari:2309": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:2309"
+  "score": 0.996,
+  "path": "bukhari:2309",
+  "number": "2309",
+  "old": "bukhari:2309",
+  "book": "Representation, Authorization, Business by Proxy"
  },
  "bukhari:2366": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:2366"
+  "score": 1.0,
+  "path": "bukhari:2366",
+  "number": "2366",
+  "old": "bukhari:2366",
+  "book": "Distribution of Water"
  },
  "bukhari:240": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:240"
+  "score": 1.0,
+  "path": "bukhari:240",
+  "number": "240",
+  "old": "bukhari:240",
+  "book": "Ablutions (Wudu')"
  },
  "bukhari:2432": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:2432"
+  "score": 1.0,
+  "path": "bukhari:2432",
+  "number": "2432",
+  "old": "bukhari:2432",
+  "book": "Lost Things Picked up by Someone (Luqatah)"
  },
  "bukhari:2439": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:2439"
+  "score": 1.0,
+  "path": "bukhari:2439",
+  "number": "2439",
+  "old": "bukhari:2439",
+  "book": "Lost Things Picked up by Someone (Luqatah)"
  },
  "bukhari:245": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:245"
+  "score": 1.0,
+  "path": "bukhari:245",
+  "number": "245",
+  "old": "bukhari:245",
+  "book": "Ablutions (Wudu')"
  },
  "bukhari:2468": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:2468"
+  "score": 0.998,
+  "path": "bukhari:2468",
+  "number": "2468",
+  "old": "bukhari:2468",
+  "book": "Oppressions"
  },
  "bukhari:2567": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:2567"
+  "score": 0.989,
+  "path": "bukhari:2567",
+  "number": "2567",
+  "old": "bukhari:2567",
+  "book": "Gifts"
  },
  "bukhari:2575": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:2575"
+  "score": 1.0,
+  "path": "bukhari:2575",
+  "number": "2575",
+  "old": "bukhari:2575",
+  "book": "Gifts"
  },
  "bukhari:2576": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:2576"
+  "score": 1.0,
+  "path": "bukhari:2576",
+  "number": "2576",
+  "old": "bukhari:2576",
+  "book": "Gifts"
  },
  "bukhari:2582": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:2582"
+  "score": 1.0,
+  "path": "bukhari:2582",
+  "number": "2582",
+  "old": "bukhari:2582",
+  "book": "Gifts"
  },
  "bukhari:2602": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:2602"
+  "score": 0.995,
+  "path": "bukhari:2602",
+  "number": "2602",
+  "old": "bukhari:2602",
+  "book": "Gifts"
  },
  "bukhari:2614": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:2614"
+  "score": 1.0,
+  "path": "bukhari:2614",
+  "number": "2614",
+  "old": "bukhari:2614",
+  "book": "Gifts"
  },
  "bukhari:2650": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:2650"
+  "score": 1.0,
+  "path": "bukhari:2650",
+  "number": "2650",
+  "old": "bukhari:2650",
+  "book": "Witnesses"
  },
  "bukhari:2718": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:2718"
+  "score": 1.0,
+  "path": "bukhari:2718",
+  "number": "2718",
+  "old": "bukhari:2718",
+  "book": "Conditions"
  },
  "bukhari:2731": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:2731"
+  "score": 0.999,
+  "path": "bukhari:2731",
+  "number": "2731",
+  "old": "bukhari:2731",
+  "book": "Conditions"
  },
  "bukhari:2754": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:2754"
+  "score": 0.983,
+  "path": "bukhari:2754",
+  "number": "2754",
+  "old": "bukhari:2754",
+  "book": "Wills and Testaments (Wasaayaa)"
  },
  "bukhari:2758": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:2758"
+  "score": 0.971,
+  "path": "bukhari:2758",
+  "number": "2758",
+  "old": "bukhari:2758",
+  "book": "Wills and Testaments (Wasaayaa)"
  },
  "bukhari:2768": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:2768"
+  "score": 1.0,
+  "path": "bukhari:2768",
+  "number": "2768",
+  "old": "bukhari:2768",
+  "book": "Wills and Testaments (Wasaayaa)"
  },
  "bukhari:2802": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:2802"
+  "score": 1.0,
+  "path": "bukhari:2802",
+  "number": "2802",
+  "old": "bukhari:2802",
+  "book": "Fighting for the Cause of Allah (Jihaad)"
  },
  "bukhari:2837": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:2837"
+  "score": 1.0,
+  "path": "bukhari:2837",
+  "number": "2837",
+  "old": "bukhari:2837",
+  "book": "Fighting for the Cause of Allah (Jihaad)"
  },
  "bukhari:2861": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:2861"
+  "score": 1.0,
+  "path": "bukhari:2861",
+  "number": "2861",
+  "old": "bukhari:2861",
+  "book": "Fighting for the Cause of Allah (Jihaad)"
  },
  "bukhari:2889": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:2889"
+  "score": 1.0,
+  "path": "bukhari:2889",
+  "number": "2889",
+  "old": "bukhari:2889",
+  "book": "Fighting for the Cause of Allah (Jihaad)"
  },
  "bukhari:2893": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:2893"
+  "score": 0.992,
+  "path": "bukhari:2893",
+  "number": "2893",
+  "old": "bukhari:2893",
+  "book": "Fighting for the Cause of Allah (Jihaad)"
  },
  "bukhari:2908": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:2908"
+  "score": 1.0,
+  "path": "bukhari:2908",
+  "number": "2908",
+  "old": "bukhari:2908",
+  "book": "Fighting for the Cause of Allah (Jihaad)"
  },
  "bukhari:2911": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:2911"
+  "score": 0.96,
+  "path": "bukhari:2911",
+  "number": "2911",
+  "old": "bukhari:2911",
+  "book": "Fighting for the Cause of Allah (Jihaad)"
  },
  "bukhari:2916": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:2916"
+  "score": 1.0,
+  "path": "bukhari:2916",
+  "number": "2916",
+  "old": "bukhari:2916",
+  "book": "Fighting for the Cause of Allah (Jihaad)"
  },
  "bukhari:2937": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:2937"
+  "score": 1.0,
+  "path": "bukhari:2937",
+  "number": "2937",
+  "old": "bukhari:2937",
+  "book": "Fighting for the Cause of Allah (Jihaad)"
  },
  "bukhari:2947": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:2947"
+  "score": 1.0,
+  "path": "bukhari:2947",
+  "number": "2947",
+  "old": "bukhari:2947",
+  "book": "Fighting for the Cause of Allah (Jihaad)"
  },
  "bukhari:2950": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:2950"
+  "score": 1.0,
+  "path": "bukhari:2950",
+  "number": "2950",
+  "old": "bukhari:2950",
+  "book": "Fighting for the Cause of Allah (Jihaad)"
  },
  "bukhari:3001": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3001"
+  "score": 1.0,
+  "path": "bukhari:3001",
+  "number": "3001",
+  "old": "bukhari:3001",
+  "book": "Fighting for the Cause of Allah (Jihaad)"
  },
  "bukhari:3020": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3020"
+  "score": 0.997,
+  "path": "bukhari:3020",
+  "number": "3020",
+  "old": "bukhari:3020",
+  "book": "Fighting for the Cause of Allah (Jihaad)"
  },
  "bukhari:3034": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3034"
+  "score": 0.996,
+  "path": "bukhari:3034",
+  "number": "3034",
+  "old": "bukhari:3034",
+  "book": "Fighting for the Cause of Allah (Jihaad)"
  },
  "bukhari:3071": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3071"
+  "score": 0.993,
+  "path": "bukhari:3071",
+  "number": "3071",
+  "old": "bukhari:3071",
+  "book": "Fighting for the Cause of Allah (Jihaad)"
  },
  "bukhari:3097": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3097"
+  "score": 1.0,
+  "path": "bukhari:3097",
+  "number": "3097",
+  "old": "bukhari:3097",
+  "book": "One-fifth of Booty to the Cause of Allah (Khumus)"
  },
  "bukhari:3100": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3100"
+  "score": 1.0,
+  "path": "bukhari:3100",
+  "number": "3100",
+  "old": "bukhari:3100",
+  "book": "One-fifth of Booty to the Cause of Allah (Khumus)"
  },
  "bukhari:3107": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3107"
+  "score": 0.975,
+  "path": "bukhari:3107",
+  "number": "3107",
+  "old": "bukhari:3107",
+  "book": "One-fifth of Booty to the Cause of Allah (Khumus)"
  },
  "bukhari:3108": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3108"
+  "score": 0.975,
+  "path": "bukhari:3108",
+  "number": "3108",
+  "old": "bukhari:3108",
+  "book": "One-fifth of Booty to the Cause of Allah (Khumus)"
  },
  "bukhari:3109": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3109"
+  "score": 1.0,
+  "path": "bukhari:3109",
+  "number": "3109",
+  "old": "bukhari:3109",
+  "book": "One-fifth of Booty to the Cause of Allah (Khumus)"
  },
  "bukhari:3147": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3147"
+  "score": 0.993,
+  "path": "bukhari:3147",
+  "number": "3147",
+  "old": "bukhari:3147",
+  "book": "One-fifth of Booty to the Cause of Allah (Khumus)"
  },
  "bukhari:3148": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3148"
+  "score": 1.0,
+  "path": "bukhari:3148",
+  "number": "3148",
+  "old": "bukhari:3148",
+  "book": "One-fifth of Booty to the Cause of Allah (Khumus)"
  },
  "bukhari:3150": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3150"
+  "score": 1.0,
+  "path": "bukhari:3150",
+  "number": "3150",
+  "old": "bukhari:3150",
+  "book": "One-fifth of Booty to the Cause of Allah (Khumus)"
  },
  "bukhari:3185": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3185"
+  "score": 0.994,
+  "path": "bukhari:3185",
+  "number": "3185",
+  "old": "bukhari:3185",
+  "book": "Jizyah and Mawaada'ah"
  },
  "bukhari:3206": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3206"
+  "score": 0.992,
+  "path": "bukhari:3206",
+  "number": "3206",
+  "old": "bukhari:3206",
+  "book": "Beginning of Creation"
  },
  "bukhari:3220": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3220"
+  "score": 1.0,
+  "path": "bukhari:3220",
+  "number": "3220",
+  "old": "bukhari:3220",
+  "book": "Beginning of Creation"
  },
  "bukhari:3317": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3317"
+  "score": 1.0,
+  "path": "bukhari:3317",
+  "number": "3317",
+  "old": "bukhari:3317",
+  "book": "Beginning of Creation"
  },
  "bukhari:3355": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3355"
+  "score": 0.99,
+  "path": "bukhari:3355",
+  "number": "3355",
+  "old": "bukhari:3355",
+  "book": "Prophets"
  },
  "bukhari:3406": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3406"
+  "score": 1.0,
+  "path": "bukhari:3406",
+  "number": "3406",
+  "old": "bukhari:3406",
+  "book": "Prophets"
  },
  "bukhari:344": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:344"
+  "score": 0.998,
+  "path": "bukhari:344",
+  "number": "344",
+  "old": "bukhari:344",
+  "book": "Rubbing hands and feet with dust (Tayammum)"
  },
  "bukhari:3445": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3445"
+  "score": 1.0,
+  "path": "bukhari:3445",
+  "number": "3445",
+  "old": "bukhari:3445",
+  "book": "Prophets"
  },
  "bukhari:3547": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3547"
+  "score": 1.0,
+  "path": "bukhari:3547",
+  "number": "3547",
+  "old": "bukhari:3547",
+  "book": "Virtues and Merits of the Prophet (pbuh) and his Companions"
  },
  "bukhari:3550": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3550"
+  "score": 1.0,
+  "path": "bukhari:3550",
+  "number": "3550",
+  "old": "bukhari:3550",
+  "book": "Virtues and Merits of the Prophet (pbuh) and his Companions"
  },
  "bukhari:3551": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3551"
+  "score": 0.986,
+  "path": "bukhari:3551",
+  "number": "3551",
+  "old": "bukhari:3551",
+  "book": "Virtues and Merits of the Prophet (pbuh) and his Companions"
  },
  "bukhari:3552": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3552"
+  "score": 1.0,
+  "path": "bukhari:3552",
+  "number": "3552",
+  "old": "bukhari:3552",
+  "book": "Virtues and Merits of the Prophet (pbuh) and his Companions"
  },
  "bukhari:3558": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3558"
+  "score": 1.0,
+  "path": "bukhari:3558",
+  "number": "3558",
+  "old": "bukhari:3558",
+  "book": "Virtues and Merits of the Prophet (pbuh) and his Companions"
  },
  "bukhari:3561": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3561"
+  "score": 1.0,
+  "path": "bukhari:3561",
+  "number": "3561",
+  "old": "bukhari:3561",
+  "book": "Virtues and Merits of the Prophet (pbuh) and his Companions"
  },
  "bukhari:3562": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3562"
+  "score": 1.0,
+  "path": "bukhari:3562",
+  "number": "3562",
+  "old": "bukhari:3562",
+  "book": "Virtues and Merits of the Prophet (pbuh) and his Companions"
  },
  "bukhari:3563": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3563"
+  "score": 0.983,
+  "path": "bukhari:3563",
+  "number": "3563",
+  "old": "bukhari:3563",
+  "book": "Virtues and Merits of the Prophet (pbuh) and his Companions"
  },
  "bukhari:3568": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3568"
+  "score": 1.0,
+  "path": "bukhari:3567",
+  "number": "3567",
+  "old": "bukhari:3568",
+  "book": "Virtues and Merits of the Prophet (pbuh) and his Companions"
  },
  "bukhari:3569": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3569"
+  "score": 1.0,
+  "path": "bukhari:3569",
+  "number": "3569",
+  "old": "bukhari:3569",
+  "book": "Virtues and Merits of the Prophet (pbuh) and his Companions"
  },
  "bukhari:3571": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3571"
+  "score": 0.996,
+  "path": "bukhari:3571",
+  "number": "3571",
+  "old": "bukhari:3571",
+  "book": "Virtues and Merits of the Prophet (pbuh) and his Companions"
  },
  "bukhari:3616": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3616"
+  "score": 1.0,
+  "path": "bukhari:3616",
+  "number": "3616",
+  "old": "bukhari:3616",
+  "book": "Virtues and Merits of the Prophet (pbuh) and his Companions"
  },
  "bukhari:3623": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3623"
+  "score": 1.0,
+  "path": "bukhari:3623",
+  "number": "3623",
+  "old": "bukhari:3623",
+  "book": "Virtues and Merits of the Prophet (pbuh) and his Companions"
  },
  "bukhari:3625": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3625"
+  "score": 1.0,
+  "path": "bukhari:3625",
+  "number": "3625",
+  "old": "bukhari:3625",
+  "book": "Virtues and Merits of the Prophet (pbuh) and his Companions"
  },
  "bukhari:3662": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3662"
+  "score": 0.983,
+  "path": "bukhari:3662",
+  "number": "3662",
+  "old": "bukhari:3662",
+  "book": "Companions of the Prophet"
  },
  "bukhari:3705": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3705"
+  "score": 0.997,
+  "path": "bukhari:3705",
+  "number": "3705",
+  "old": "bukhari:3705",
+  "book": "Companions of the Prophet"
  },
  "bukhari:3752": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3752"
+  "score": 1.0,
+  "path": "bukhari:3752",
+  "number": "3752",
+  "old": "bukhari:3752",
+  "book": "Companions of the Prophet"
  },
  "bukhari:3759": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3759"
+  "score": 1.0,
+  "path": "bukhari:3759",
+  "number": "3759",
+  "old": "bukhari:3759",
+  "book": "Companions of the Prophet"
  },
  "bukhari:3811": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3811"
+  "score": 0.991,
+  "path": "bukhari:3811",
+  "number": "3811",
+  "old": "bukhari:3811",
+  "book": "Merits of the Helpers in Madinah (Ansaar)"
  },
  "bukhari:3816": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3816"
+  "score": 1.0,
+  "path": "bukhari:3816",
+  "number": "3816",
+  "old": "bukhari:3816",
+  "book": "Merits of the Helpers in Madinah (Ansaar)"
  },
  "bukhari:3856": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3856"
+  "score": 1.0,
+  "path": "bukhari:3856",
+  "number": "3856",
+  "old": "bukhari:3856",
+  "book": "Merits of the Helpers in Madinah (Ansaar)"
  },
  "bukhari:3917": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3917"
+  "score": 1.0,
+  "path": "bukhari:3917",
+  "number": "3917",
+  "old": "bukhari:3917",
+  "book": "Merits of the Helpers in Madinah (Ansaar)"
  },
  "bukhari:3944": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:3944"
+  "score": 1.0,
+  "path": "bukhari:3944",
+  "number": "3944",
+  "old": "bukhari:3944",
+  "book": "Merits of the Helpers in Madinah (Ansaar)"
  },
  "bukhari:4003": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:4003"
+  "score": 0.994,
+  "path": "bukhari:4003",
+  "number": "4003",
+  "old": "bukhari:4003",
+  "book": "Military Expeditions led by the Prophet (pbuh) (Al-Maghaazi)"
  },
  "bukhari:4070": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:4070"
+  "score": 0.977,
+  "path": "bukhari:4070",
+  "number": "4070",
+  "old": "bukhari:4070",
+  "book": "Military Expeditions led by the Prophet (pbuh) (Al-Maghaazi)"
  },
  "bukhari:4075": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:4075"
+  "score": 0.996,
+  "path": "bukhari:4075",
+  "number": "4075",
+  "old": "bukhari:4075",
+  "book": "Military Expeditions led by the Prophet (pbuh) (Al-Maghaazi)"
  },
  "bukhari:4101": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:4101"
+  "score": 0.998,
+  "path": "bukhari:4101",
+  "number": "4101",
+  "old": "bukhari:4101",
+  "book": "Military Expeditions led by the Prophet (pbuh) (Al-Maghaazi)"
  },
  "bukhari:4104": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:4104"
+  "score": 0.991,
+  "path": "bukhari:4104",
+  "number": "4104",
+  "old": "bukhari:4104",
+  "book": "Military Expeditions led by the Prophet (pbuh) (Al-Maghaazi)"
  },
  "bukhari:4177": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:4177"
+  "score": 0.995,
+  "path": "bukhari:4177",
+  "number": "4177",
+  "old": "bukhari:4177",
+  "book": "Military Expeditions led by the Prophet (pbuh) (Al-Maghaazi)"
  },
  "bukhari:4205": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:4205"
+  "score": 1.0,
+  "path": "bukhari:4205",
+  "number": "4205",
+  "old": "bukhari:4205",
+  "book": "Military Expeditions led by the Prophet (pbuh) (Al-Maghaazi)"
  },
  "bukhari:4232": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:4232"
+  "score": 1.0,
+  "path": "bukhari:4232",
+  "number": "4232",
+  "old": "bukhari:4232",
+  "book": "Military Expeditions led by the Prophet (pbuh) (Al-Maghaazi)"
  },
  "bukhari:4250": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:4250"
+  "score": 1.0,
+  "path": "bukhari:4250",
+  "number": "4250",
+  "old": "bukhari:4250",
+  "book": "Military Expeditions led by the Prophet (pbuh) (Al-Maghaazi)"
  },
  "bukhari:426": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:426"
+  "score": 1.0,
+  "path": "bukhari:426",
+  "number": "426",
+  "old": "bukhari:426",
+  "book": "Prayers (Salat)"
  },
  "bukhari:4323": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:4323"
+  "score": 0.995,
+  "path": "bukhari:4323",
+  "number": "4323",
+  "old": "bukhari:4323",
+  "book": "Military Expeditions led by the Prophet (pbuh) (Al-Maghaazi)"
  },
  "bukhari:4333": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:4333"
+  "score": 0.995,
+  "path": "bukhari:4333",
+  "number": "4333",
+  "old": "bukhari:4333",
+  "book": "Military Expeditions led by the Prophet (pbuh) (Al-Maghaazi)"
  },
  "bukhari:4358": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:4358"
+  "score": 1.0,
+  "path": "bukhari:4358",
+  "number": "4358",
+  "old": "bukhari:4358",
+  "book": "Military Expeditions led by the Prophet (pbuh) (Al-Maghaazi)"
  },
  "bukhari:4418": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:4418"
+  "score": 0.997,
+  "path": "bukhari:4418",
+  "number": "4418",
+  "old": "bukhari:4418",
+  "book": "Military Expeditions led by the Prophet (pbuh) (Al-Maghaazi)"
  },
  "bukhari:4428": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:4428"
+  "score": 1.0,
+  "path": "bukhari:4428",
+  "number": "4428",
+  "old": "bukhari:4428",
+  "book": "Military Expeditions led by the Prophet (pbuh) (Al-Maghaazi)"
  },
  "bukhari:4431": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:4431"
+  "score": 0.991,
+  "path": "bukhari:4431",
+  "number": "4431",
+  "old": "bukhari:4431",
+  "book": "Military Expeditions led by the Prophet (pbuh) (Al-Maghaazi)"
  },
  "bukhari:4437": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:4437"
+  "score": 0.984,
+  "path": "bukhari:4437",
+  "number": "4437",
+  "old": "bukhari:4437",
+  "book": "Military Expeditions led by the Prophet (pbuh) (Al-Maghaazi)"
  },
  "bukhari:4438": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:4438"
+  "score": 1.0,
+  "path": "bukhari:4438",
+  "number": "4438",
+  "old": "bukhari:4438",
+  "book": "Military Expeditions led by the Prophet (pbuh) (Al-Maghaazi)"
  },
  "bukhari:4439": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:4439"
+  "score": 1.0,
+  "path": "bukhari:4439",
+  "number": "4439",
+  "old": "bukhari:4439",
+  "book": "Military Expeditions led by the Prophet (pbuh) (Al-Maghaazi)"
  },
  "bukhari:4440": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:4440"
+  "score": 0.99,
+  "path": "bukhari:4440",
+  "number": "4440",
+  "old": "bukhari:4440",
+  "book": "Military Expeditions led by the Prophet (pbuh) (Al-Maghaazi)"
  },
  "bukhari:4448": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:4448"
+  "score": 1.0,
+  "path": "bukhari:4448",
+  "number": "4448",
+  "old": "bukhari:4448",
+  "book": "Military Expeditions led by the Prophet (pbuh) (Al-Maghaazi)"
  },
  "bukhari:4462": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:4462"
+  "score": 1.0,
+  "path": "bukhari:4462",
+  "number": "4462",
+  "old": "bukhari:4462",
+  "book": "Military Expeditions led by the Prophet (pbuh) (Al-Maghaazi)"
  },
  "bukhari:4467": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:4467"
+  "score": 1.0,
+  "path": "bukhari:4467",
+  "number": "4467",
+  "old": "bukhari:4467",
+  "book": "Military Expeditions led by the Prophet (pbuh) (Al-Maghaazi)"
  },
  "bukhari:4566": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:4566"
+  "score": 0.991,
+  "path": "bukhari:4566",
+  "number": "4566",
+  "old": "bukhari:4566",
+  "book": "Prophetic Commentary on the Qur'an (Tafseer of the Prophet (pbuh))"
  },
  "bukhari:4571": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:4571"
+  "score": 1.0,
+  "path": "bukhari:4571",
+  "number": "4571",
+  "old": "bukhari:4571",
+  "book": "Prophetic Commentary on the Qur'an (Tafseer of the Prophet (pbuh))"
  },
  "bukhari:458": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:458"
+  "score": 1.0,
+  "path": "bukhari:458",
+  "number": "458",
+  "old": "bukhari:458",
+  "book": "Prayers (Salat)"
  },
  "bukhari:4582": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:4582"
+  "score": 1.0,
+  "path": "bukhari:4582",
+  "number": "4582",
+  "old": "bukhari:4582",
+  "book": "Prophetic Commentary on the Qur'an (Tafseer of the Prophet (pbuh))"
  },
  "bukhari:4677": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:4677"
+  "score": 0.998,
+  "path": "bukhari:4677",
+  "number": "4677",
+  "old": "bukhari:4677",
+  "book": "Prophetic Commentary on the Qur'an (Tafseer of the Prophet (pbuh))"
  },
  "bukhari:4712": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:4712"
+  "score": 0.994,
+  "path": "bukhari:4712",
+  "number": "4712",
+  "old": "bukhari:4712",
+  "book": "Prophetic Commentary on the Qur'an (Tafseer of the Prophet (pbuh))"
  },
  "bukhari:475": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:475"
+  "score": 1.0,
+  "path": "bukhari:475",
+  "number": "475",
+  "old": "bukhari:475",
+  "book": "Prayers (Salat)"
  },
  "bukhari:4750": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:4750"
+  "score": 0.997,
+  "path": "bukhari:4750",
+  "number": "4750",
+  "old": "bukhari:4750",
+  "book": "Prophetic Commentary on the Qur'an (Tafseer of the Prophet (pbuh))"
  },
  "bukhari:4828": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:4828"
+  "score": 1.0,
+  "path": "bukhari:4828",
+  "number": "4828",
+  "old": "bukhari:4828",
+  "book": "Prophetic Commentary on the Qur'an (Tafseer of the Prophet (pbuh))"
  },
  "bukhari:4837": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:4837"
+  "score": 1.0,
+  "path": "bukhari:4837",
+  "number": "4837",
+  "old": "bukhari:4837",
+  "book": "Prophetic Commentary on the Qur'an (Tafseer of the Prophet (pbuh))"
  },
  "bukhari:4877": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:4877"
+  "score": 0.987,
+  "path": "bukhari:4877",
+  "number": "4877",
+  "old": "bukhari:4877",
+  "book": "Prophetic Commentary on the Qur'an (Tafseer of the Prophet (pbuh))"
  },
  "bukhari:4889": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:4889"
+  "score": 0.995,
+  "path": "bukhari:4889",
+  "number": "4889",
+  "old": "bukhari:4889",
+  "book": "Prophetic Commentary on the Qur'an (Tafseer of the Prophet (pbuh))"
  },
  "bukhari:4913": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:4913"
+  "score": 0.997,
+  "path": "bukhari:4913",
+  "number": "4913",
+  "old": "bukhari:4913",
+  "book": "Prophetic Commentary on the Qur'an (Tafseer of the Prophet (pbuh))"
  },
  "bukhari:5017": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5017"
+  "score": 1.0,
+  "path": "bukhari:5017",
+  "number": "5017",
+  "old": "bukhari:5017",
+  "book": "Virtues of the Qur'an"
  },
  "bukhari:5050": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5050"
+  "score": 1.0,
+  "path": "bukhari:5050",
+  "number": "5050",
+  "old": "bukhari:5050",
+  "book": "Virtues of the Qur'an"
  },
  "bukhari:5162": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5162"
+  "score": 1.0,
+  "path": "bukhari:5162",
+  "number": "5162",
+  "old": "bukhari:5162",
+  "book": "Wedlock, Marriage (Nikaah)"
  },
  "bukhari:5166": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5166"
+  "score": 1.0,
+  "path": "bukhari:5166",
+  "number": "5166",
+  "old": "bukhari:5166",
+  "book": "Wedlock, Marriage (Nikaah)"
  },
  "bukhari:5178": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5178"
+  "score": 1.0,
+  "path": "bukhari:5178",
+  "number": "5178",
+  "old": "bukhari:5178",
+  "book": "Wedlock, Marriage (Nikaah)"
  },
  "bukhari:5181": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5181"
+  "score": 1.0,
+  "path": "bukhari:5181",
+  "number": "5181",
+  "old": "bukhari:5181",
+  "book": "Wedlock, Marriage (Nikaah)"
  },
  "bukhari:5189": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5189"
+  "score": 1.0,
+  "path": "bukhari:5189",
+  "number": "5189",
+  "old": "bukhari:5189",
+  "book": "Wedlock, Marriage (Nikaah)"
  },
  "bukhari:5191": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5191"
+  "score": 0.999,
+  "path": "bukhari:5191",
+  "number": "5191",
+  "old": "bukhari:5191",
+  "book": "Wedlock, Marriage (Nikaah)"
  },
  "bukhari:520": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:520"
+  "score": 0.994,
+  "path": "bukhari:520",
+  "number": "520",
+  "old": "bukhari:520",
+  "book": "Prayers (Salat)"
  },
  "bukhari:5217": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5217"
+  "score": 1.0,
+  "path": "bukhari:5217",
+  "number": "5217",
+  "old": "bukhari:5217",
+  "book": "Wedlock, Marriage (Nikaah)"
  },
  "bukhari:5225": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5225"
+  "score": 1.0,
+  "path": "bukhari:5225",
+  "number": "5225",
+  "old": "bukhari:5225",
+  "book": "Wedlock, Marriage (Nikaah)"
  },
  "bukhari:5228": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5228"
+  "score": 1.0,
+  "path": "bukhari:5228",
+  "number": "5228",
+  "old": "bukhari:5228",
+  "book": "Wedlock, Marriage (Nikaah)"
  },
  "bukhari:5268": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5268"
+  "score": 1.0,
+  "path": "bukhari:5268",
+  "number": "5268",
+  "old": "bukhari:5268",
+  "book": "Divorce"
  },
  "bukhari:5357": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5357"
+  "score": 1.0,
+  "path": "bukhari:5357",
+  "number": "5357",
+  "old": "bukhari:5357",
+  "book": "Supporting the Family"
  },
  "bukhari:5366": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5366"
+  "score": 1.0,
+  "path": "bukhari:5366",
+  "number": "5366",
+  "old": "bukhari:5366",
+  "book": "Supporting the Family"
  },
  "bukhari:5374": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5374"
+  "score": 1.0,
+  "path": "bukhari:5374",
+  "number": "5374",
+  "old": "bukhari:5374",
+  "book": "Food, Meals"
  },
  "bukhari:5383": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5383"
+  "score": 1.0,
+  "path": "bukhari:5383",
+  "number": "5383",
+  "old": "bukhari:5383",
+  "book": "Food, Meals"
  },
  "bukhari:5391": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5391"
+  "score": 1.0,
+  "path": "bukhari:5391",
+  "number": "5391",
+  "old": "bukhari:5391",
+  "book": "Food, Meals"
  },
  "bukhari:5413": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5413"
+  "score": 1.0,
+  "path": "bukhari:5413",
+  "number": "5413",
+  "old": "bukhari:5413",
+  "book": "Food, Meals"
  },
  "bukhari:5414": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5414"
+  "score": 1.0,
+  "path": "bukhari:5414",
+  "number": "5414",
+  "old": "bukhari:5414",
+  "book": "Food, Meals"
  },
  "bukhari:5425": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5425"
+  "score": 0.993,
+  "path": "bukhari:5425",
+  "number": "5425",
+  "old": "bukhari:5425",
+  "book": "Food, Meals"
  },
  "bukhari:5431": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5431"
+  "score": 1.0,
+  "path": "bukhari:5431",
+  "number": "5431",
+  "old": "bukhari:5431",
+  "book": "Food, Meals"
  },
  "bukhari:5443": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5443"
+  "score": 1.0,
+  "path": "bukhari:5443",
+  "number": "5443",
+  "old": "bukhari:5443",
+  "book": "Food, Meals"
  },
  "bukhari:5537": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5537"
+  "score": 1.0,
+  "path": "bukhari:5537",
+  "number": "5537",
+  "old": "bukhari:5537",
+  "book": "Hunting, Slaughtering"
  },
  "bukhari:5611": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5611"
+  "score": 0.993,
+  "path": "bukhari:5611",
+  "number": "5611",
+  "old": "bukhari:5611",
+  "book": "Drinks"
  },
  "bukhari:5620": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5620"
+  "score": 1.0,
+  "path": "bukhari:5620",
+  "number": "5620",
+  "old": "bukhari:5620",
+  "book": "Drinks"
  },
  "bukhari:5637": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5637"
+  "score": 1.0,
+  "path": "bukhari:5637",
+  "number": "5637",
+  "old": "bukhari:5637",
+  "book": "Drinks"
  },
  "bukhari:5646": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5646"
+  "score": 1.0,
+  "path": "bukhari:5646",
+  "number": "5646",
+  "old": "bukhari:5646",
+  "book": "Patients"
  },
  "bukhari:5682": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5682"
+  "score": 1.0,
+  "path": "bukhari:5682",
+  "number": "5682",
+  "old": "bukhari:5682",
+  "book": "Medicine"
  },
  "bukhari:5683": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5683"
+  "score": 1.0,
+  "path": "bukhari:5683",
+  "number": "5683",
+  "old": "bukhari:5683",
+  "book": "Medicine"
  },
  "bukhari:5713": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5713"
+  "score": 1.0,
+  "path": "bukhari:5713",
+  "number": "5713",
+  "old": "bukhari:5713",
+  "book": "Medicine"
  },
  "bukhari:5735": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5735"
+  "score": 1.0,
+  "path": "bukhari:5735",
+  "number": "5735",
+  "old": "bukhari:5735",
+  "book": "Medicine"
  },
  "bukhari:5748": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5748"
+  "score": 1.0,
+  "path": "bukhari:5748",
+  "number": "5748",
+  "old": "bukhari:5748",
+  "book": "Medicine"
  },
  "bukhari:5751": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5751"
+  "score": 1.0,
+  "path": "bukhari:5751",
+  "number": "5751",
+  "old": "bukhari:5751",
+  "book": "Medicine"
  },
  "bukhari:5801": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5801"
+  "score": 1.0,
+  "path": "bukhari:5801",
+  "number": "5801",
+  "old": "bukhari:5801",
+  "book": "Dress"
  },
  "bukhari:5809": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5809"
+  "score": 1.0,
+  "path": "bukhari:5809",
+  "number": "5809",
+  "old": "bukhari:5809",
+  "book": "Dress"
  },
  "bukhari:5810": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5810"
+  "score": 0.997,
+  "path": "bukhari:5810",
+  "number": "5810",
+  "old": "bukhari:5810",
+  "book": "Dress"
  },
  "bukhari:5813": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5813"
+  "score": 1.0,
+  "path": "bukhari:5813",
+  "number": "5813",
+  "old": "bukhari:5813",
+  "book": "Dress"
  },
  "bukhari:5817": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5817"
+  "score": 1.0,
+  "path": "bukhari:5817",
+  "number": "5817",
+  "old": "bukhari:5817",
+  "book": "Dress"
  },
  "bukhari:5818": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5818"
+  "score": 1.0,
+  "path": "bukhari:5818",
+  "number": "5818",
+  "old": "bukhari:5818",
+  "book": "Dress"
  },
  "bukhari:5843": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5843"
+  "score": 0.996,
+  "path": "bukhari:5843",
+  "number": "5843",
+  "old": "bukhari:5843",
+  "book": "Dress"
  },
  "bukhari:5854": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5854"
+  "score": 1.0,
+  "path": "bukhari:5854",
+  "number": "5854",
+  "old": "bukhari:5854",
+  "book": "Dress"
  },
  "bukhari:5857": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5857"
+  "score": 1.0,
+  "path": "bukhari:5857",
+  "number": "5857",
+  "old": "bukhari:5857",
+  "book": "Dress"
  },
  "bukhari:5861": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5861"
+  "score": 1.0,
+  "path": "bukhari:5861",
+  "number": "5861",
+  "old": "bukhari:5861",
+  "book": "Dress"
  },
  "bukhari:5862": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5862"
+  "score": 1.0,
+  "path": "bukhari:5862",
+  "number": "5862",
+  "old": "bukhari:5862",
+  "book": "Dress"
  },
  "bukhari:5866": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5866"
+  "score": 1.0,
+  "path": "bukhari:5866",
+  "number": "5866",
+  "old": "bukhari:5866",
+  "book": "Dress"
  },
  "bukhari:590": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:590"
+  "score": 1.0,
+  "path": "bukhari:590",
+  "number": "590",
+  "old": "bukhari:590",
+  "book": "Times of the Prayers"
  },
  "bukhari:5901": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5901"
+  "score": 1.0,
+  "path": "bukhari:5901",
+  "number": "5901",
+  "old": "bukhari:5901",
+  "book": "Dress"
  },
  "bukhari:5903": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5903"
+  "score": 1.0,
+  "path": "bukhari:5903",
+  "number": "5903",
+  "old": "bukhari:5903",
+  "book": "Dress"
  },
  "bukhari:5907": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5907"
+  "score": 1.0,
+  "path": "bukhari:5907",
+  "number": "5907",
+  "old": "bukhari:5907",
+  "book": "Dress"
  },
  "bukhari:5908": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5908"
+  "score": 0.957,
+  "path": "bukhari:5908",
+  "number": "5908",
+  "old": "bukhari:5908",
+  "book": "Dress"
  },
  "bukhari:5923": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5923"
+  "score": 1.0,
+  "path": "bukhari:5923",
+  "number": "5923",
+  "old": "bukhari:5923",
+  "book": "Dress"
  },
  "bukhari:5924": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5924"
+  "score": 1.0,
+  "path": "bukhari:5924",
+  "number": "5924",
+  "old": "bukhari:5924",
+  "book": "Dress"
  },
  "bukhari:5929": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5929"
+  "score": 1.0,
+  "path": "bukhari:5929",
+  "number": "5929",
+  "old": "bukhari:5929",
+  "book": "Dress"
  },
  "bukhari:599": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:599"
+  "score": 1.0,
+  "path": "bukhari:599",
+  "number": "599",
+  "old": "bukhari:599",
+  "book": "Times of the Prayers"
  },
  "bukhari:5993": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5993"
+  "score": 1.0,
+  "path": "bukhari:5993",
+  "number": "5993",
+  "old": "bukhari:5993",
+  "book": "Good Manners and Form (Al-Adab)"
  },
  "bukhari:5996": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:5996"
+  "score": 1.0,
+  "path": "bukhari:5996",
+  "number": "5996",
+  "old": "bukhari:5996",
+  "book": "Good Manners and Form (Al-Adab)"
  },
  "bukhari:6003": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6003"
+  "score": 1.0,
+  "path": "bukhari:6003",
+  "number": "6003",
+  "old": "bukhari:6003",
+  "book": "Good Manners and Form (Al-Adab)"
  },
  "bukhari:6031": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6031"
+  "score": 1.0,
+  "path": "bukhari:6031",
+  "number": "6031",
+  "old": "bukhari:6031",
+  "book": "Good Manners and Form (Al-Adab)"
  },
  "bukhari:6032": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6032"
+  "score": 1.0,
+  "path": "bukhari:6032",
+  "number": "6032",
+  "old": "bukhari:6032",
+  "book": "Good Manners and Form (Al-Adab)"
  },
  "bukhari:6033": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6033"
+  "score": 1.0,
+  "path": "bukhari:6033",
+  "number": "6033",
+  "old": "bukhari:6033",
+  "book": "Good Manners and Form (Al-Adab)"
  },
  "bukhari:6034": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6034"
+  "score": 1.0,
+  "path": "bukhari:6034",
+  "number": "6034",
+  "old": "bukhari:6034",
+  "book": "Good Manners and Form (Al-Adab)"
  },
  "bukhari:6038": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6038"
+  "score": 1.0,
+  "path": "bukhari:6038",
+  "number": "6038",
+  "old": "bukhari:6038",
+  "book": "Good Manners and Form (Al-Adab)"
  },
  "bukhari:6039": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6039"
+  "score": 1.0,
+  "path": "bukhari:6039",
+  "number": "6039",
+  "old": "bukhari:6039",
+  "book": "Good Manners and Form (Al-Adab)"
  },
  "bukhari:6072": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6072"
+  "score": 1.0,
+  "path": "bukhari:6072",
+  "number": "6072",
+  "old": "bukhari:6072",
+  "book": "Good Manners and Form (Al-Adab)"
  },
  "bukhari:6088": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6088"
+  "score": 1.0,
+  "path": "bukhari:6088",
+  "number": "6088",
+  "old": "bukhari:6088",
+  "book": "Good Manners and Form (Al-Adab)"
  },
  "bukhari:6089": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6089"
+  "score": 1.0,
+  "path": "bukhari:6089",
+  "number": "6089",
+  "old": "bukhari:6089",
+  "book": "Good Manners and Form (Al-Adab)"
  },
  "bukhari:6090": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6090"
+  "score": 1.0,
+  "path": "bukhari:6089",
+  "number": "6089",
+  "old": "bukhari:6090",
+  "book": "Good Manners and Form (Al-Adab)"
  },
  "bukhari:6092": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6092"
+  "score": 1.0,
+  "path": "bukhari:6092",
+  "number": "6092",
+  "old": "bukhari:6092",
+  "book": "Good Manners and Form (Al-Adab)"
  },
  "bukhari:6093": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6093"
+  "score": 1.0,
+  "path": "bukhari:6093",
+  "number": "6093",
+  "old": "bukhari:6093",
+  "book": "Good Manners and Form (Al-Adab)"
  },
  "bukhari:6126": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6126"
+  "score": 0.994,
+  "path": "bukhari:6126",
+  "number": "6126",
+  "old": "bukhari:6126",
+  "book": "Good Manners and Form (Al-Adab)"
  },
  "bukhari:6129": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6129"
+  "score": 1.0,
+  "path": "bukhari:6129",
+  "number": "6129",
+  "old": "bukhari:6129",
+  "book": "Good Manners and Form (Al-Adab)"
  },
  "bukhari:6130": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6130"
+  "score": 0.994,
+  "path": "bukhari:6130",
+  "number": "6130",
+  "old": "bukhari:6130",
+  "book": "Good Manners and Form (Al-Adab)"
  },
  "bukhari:6147": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6147"
+  "score": 1.0,
+  "path": "bukhari:6147",
+  "number": "6147",
+  "old": "bukhari:6147",
+  "book": "Good Manners and Form (Al-Adab)"
  },
  "bukhari:6185": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6185"
+  "score": 1.0,
+  "path": "bukhari:6185",
+  "number": "6185",
+  "old": "bukhari:6185",
+  "book": "Good Manners and Form (Al-Adab)"
  },
  "bukhari:6191": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6191"
+  "score": 1.0,
+  "path": "bukhari:6191",
+  "number": "6191",
+  "old": "bukhari:6191",
+  "book": "Good Manners and Form (Al-Adab)"
  },
  "bukhari:6241": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6241"
+  "score": 0.994,
+  "path": "bukhari:6241",
+  "number": "6241",
+  "old": "bukhari:6241",
+  "book": "Asking Permission"
  },
  "bukhari:6244": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6244"
+  "score": 1.0,
+  "path": "bukhari:6244",
+  "number": "6244",
+  "old": "bukhari:6244",
+  "book": "Asking Permission"
  },
  "bukhari:6247": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6247"
+  "score": 1.0,
+  "path": "bukhari:6247",
+  "number": "6247",
+  "old": "bukhari:6247",
+  "book": "Asking Permission"
  },
  "bukhari:626": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:626"
+  "score": 1.0,
+  "path": "bukhari:626",
+  "number": "626",
+  "old": "bukhari:626",
+  "book": "Call to Prayers (Adhaan)"
  },
  "bukhari:6281": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6281"
+  "score": 1.0,
+  "path": "bukhari:6281",
+  "number": "6281",
+  "old": "bukhari:6281",
+  "book": "Asking Permission"
  },
  "bukhari:6287": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6287"
+  "score": 1.0,
+  "path": "bukhari:6287",
+  "number": "6287",
+  "old": "bukhari:6287",
+  "book": "Asking Permission"
  },
  "bukhari:63": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:63"
+  "score": 1.0,
+  "path": "bukhari:63",
+  "number": "63",
+  "old": "bukhari:63",
+  "book": "Knowledge"
  },
  "bukhari:6307": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6307"
+  "score": 1.0,
+  "path": "bukhari:6307",
+  "number": "6307",
+  "old": "bukhari:6307",
+  "book": "Invocations"
  },
  "bukhari:631": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:631"
+  "score": 1.0,
+  "path": "bukhari:631",
+  "number": "631",
+  "old": "bukhari:631",
+  "book": "Call to Prayers (Adhaan)"
  },
  "bukhari:6314": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6314"
+  "score": 1.0,
+  "path": "bukhari:6314",
+  "number": "6314",
+  "old": "bukhari:6314",
+  "book": "Invocations"
  },
  "bukhari:6319": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6319"
+  "score": 1.0,
+  "path": "bukhari:6319",
+  "number": "6319",
+  "old": "bukhari:6319",
+  "book": "Invocations"
  },
  "bukhari:6361": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6361"
+  "score": 1.0,
+  "path": "bukhari:6361",
+  "number": "6361",
+  "old": "bukhari:6361",
+  "book": "Invocations"
  },
  "bukhari:6372": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6372"
+  "score": 1.0,
+  "path": "bukhari:6372",
+  "number": "6372",
+  "old": "bukhari:6372",
+  "book": "Invocations"
  },
  "bukhari:6444": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6444"
+  "score": 1.0,
+  "path": "bukhari:6444",
+  "number": "6444",
+  "old": "bukhari:6444",
+  "book": "To make the Heart Tender (Ar-Riqaq)"
  },
  "bukhari:6451": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6451"
+  "score": 1.0,
+  "path": "bukhari:6451",
+  "number": "6451",
+  "old": "bukhari:6451",
+  "book": "To make the Heart Tender (Ar-Riqaq)"
  },
  "bukhari:6452": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6452"
+  "score": 1.0,
+  "path": "bukhari:6452",
+  "number": "6452",
+  "old": "bukhari:6452",
+  "book": "To make the Heart Tender (Ar-Riqaq)"
  },
  "bukhari:6456": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6456"
+  "score": 1.0,
+  "path": "bukhari:6456",
+  "number": "6456",
+  "old": "bukhari:6456",
+  "book": "To make the Heart Tender (Ar-Riqaq)"
  },
  "bukhari:6458": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6458"
+  "score": 1.0,
+  "path": "bukhari:6458",
+  "number": "6458",
+  "old": "bukhari:6458",
+  "book": "To make the Heart Tender (Ar-Riqaq)"
  },
  "bukhari:6459": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6459"
+  "score": 1.0,
+  "path": "bukhari:6459",
+  "number": "6459",
+  "old": "bukhari:6459",
+  "book": "To make the Heart Tender (Ar-Riqaq)"
  },
  "bukhari:6509": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6509"
+  "score": 0.996,
+  "path": "bukhari:6509",
+  "number": "6509",
+  "old": "bukhari:6509",
+  "book": "To make the Heart Tender (Ar-Riqaq)"
  },
  "bukhari:6510": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6510"
+  "score": 1.0,
+  "path": "bukhari:6510",
+  "number": "6510",
+  "old": "bukhari:6510",
+  "book": "To make the Heart Tender (Ar-Riqaq)"
  },
  "bukhari:6617": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6617"
+  "score": 1.0,
+  "path": "bukhari:6617",
+  "number": "6617",
+  "old": "bukhari:6617",
+  "book": "Divine Will (Al-Qadar)"
  },
  "bukhari:665": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:665"
+  "score": 1.0,
+  "path": "bukhari:665",
+  "number": "665",
+  "old": "bukhari:665",
+  "book": "Call to Prayers (Adhaan)"
  },
  "bukhari:6651": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6651"
+  "score": 1.0,
+  "path": "bukhari:6651",
+  "number": "6651",
+  "old": "bukhari:6651",
+  "book": "Oaths and Vows"
  },
  "bukhari:6709": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6709"
+  "score": 0.997,
+  "path": "bukhari:6709",
+  "number": "6709",
+  "old": "bukhari:6709",
+  "book": "Expiation for Unfulfilled Oaths"
  },
  "bukhari:676": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:676"
+  "score": 1.0,
+  "path": "bukhari:676",
+  "number": "676",
+  "old": "bukhari:676",
+  "book": "Call to Prayers (Adhaan)"
  },
  "bukhari:6780": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6780"
+  "score": 1.0,
+  "path": "bukhari:6780",
+  "number": "6780",
+  "old": "bukhari:6780",
+  "book": "Limits and Punishments set by Allah (Hudood)"
  },
  "bukhari:68": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:68"
+  "score": 1.0,
+  "path": "bukhari:68",
+  "number": "68",
+  "old": "bukhari:68",
+  "book": "Knowledge"
  },
  "bukhari:680": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:680"
+  "score": 1.0,
+  "path": "bukhari:680",
+  "number": "680",
+  "old": "bukhari:680",
+  "book": "Call to Prayers (Adhaan)"
  },
  "bukhari:6823": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6823"
+  "score": 1.0,
+  "path": "bukhari:6823",
+  "number": "6823",
+  "old": "bukhari:6823",
+  "book": "Limits and Punishments set by Allah (Hudood)"
  },
  "bukhari:687": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:687"
+  "score": 1.0,
+  "path": "bukhari:687",
+  "number": "687",
+  "old": "bukhari:687",
+  "book": "Call to Prayers (Adhaan)"
  },
  "bukhari:6897": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:6897"
+  "score": 1.0,
+  "path": "bukhari:6897",
+  "number": "6897",
+  "old": "bukhari:6897",
+  "book": "Blood Money (Ad-Diyat)"
  },
  "bukhari:698": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:698"
+  "score": 1.0,
+  "path": "bukhari:698",
+  "number": "698",
+  "old": "bukhari:698",
+  "book": "Call to Prayers (Adhaan)"
  },
  "bukhari:707": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:707"
+  "score": 1.0,
+  "path": "bukhari:707",
+  "number": "707",
+  "old": "bukhari:707",
+  "book": "Call to Prayers (Adhaan)"
  },
  "bukhari:708": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:708"
+  "score": 1.0,
+  "path": "bukhari:708",
+  "number": "708",
+  "old": "bukhari:708",
+  "book": "Call to Prayers (Adhaan)"
  },
  "bukhari:7231": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:7231"
+  "score": 1.0,
+  "path": "bukhari:7231",
+  "number": "7231",
+  "old": "bukhari:7231",
+  "book": "Wishes"
  },
  "bukhari:7236": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:7236"
+  "score": 0.996,
+  "path": "bukhari:7236",
+  "number": "7236",
+  "old": "bukhari:7236",
+  "book": "Wishes"
  },
  "bukhari:730": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:730"
+  "score": 1.0,
+  "path": "bukhari:730",
+  "number": "730",
+  "old": "bukhari:730",
+  "book": "Call to Prayers (Adhaan)"
  },
  "bukhari:7333": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:7333"
+  "score": 1.0,
+  "path": "bukhari:7333",
+  "number": "7333",
+  "old": "bukhari:7333",
+  "book": "Holding Fast to the Qur'an and Sunnah"
  },
  "bukhari:7347": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:7347"
+  "score": 0.989,
+  "path": "bukhari:7347",
+  "number": "7347",
+  "old": "bukhari:7347",
+  "book": "Holding Fast to the Qur'an and Sunnah"
  },
  "bukhari:7391": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:7391"
+  "score": 1.0,
+  "path": "bukhari:7391",
+  "number": "7391",
+  "old": "bukhari:7391",
+  "book": "Oneness, Uniqueness of Allah (Tawheed)"
  },
  "bukhari:7394": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:7394"
+  "score": 1.0,
+  "path": "bukhari:7394",
+  "number": "7394",
+  "old": "bukhari:7394",
+  "book": "Oneness, Uniqueness of Allah (Tawheed)"
  },
  "bukhari:7448": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:7448"
+  "score": 1.0,
+  "path": "bukhari:7448",
+  "number": "7448",
+  "old": "bukhari:7448",
+  "book": "Oneness, Uniqueness of Allah (Tawheed)"
  },
  "bukhari:7480": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:7480"
+  "score": 1.0,
+  "path": "bukhari:7480",
+  "number": "7480",
+  "old": "bukhari:7480",
+  "book": "Oneness, Uniqueness of Allah (Tawheed)"
  },
  "bukhari:752": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:752"
+  "score": 1.0,
+  "path": "bukhari:752",
+  "number": "752",
+  "old": "bukhari:752",
+  "book": "Call to Prayers (Adhaan)"
  },
  "bukhari:754": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:754"
+  "score": 0.99,
+  "path": "bukhari:754",
+  "number": "754",
+  "old": "bukhari:754",
+  "book": "Call to Prayers (Adhaan)"
  },
  "bukhari:77": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:77"
+  "score": 1.0,
+  "path": "bukhari:77",
+  "number": "77",
+  "old": "bukhari:77",
+  "book": "Knowledge"
  },
  "bukhari:771": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:771"
+  "score": 1.0,
+  "path": "bukhari:771",
+  "number": "771",
+  "old": "bukhari:771",
+  "book": "Call to Prayers (Adhaan)"
  },
  "bukhari:807": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:807"
+  "score": 1.0,
+  "path": "bukhari:807",
+  "number": "807",
+  "old": "bukhari:807",
+  "book": "Call to Prayers (Adhaan)"
  },
  "bukhari:851": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:851"
+  "score": 1.0,
+  "path": "bukhari:851",
+  "number": "851",
+  "old": "bukhari:851",
+  "book": "Call to Prayers (Adhaan)"
  },
  "bukhari:918": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:918"
+  "score": 1.0,
+  "path": "bukhari:918",
+  "number": "918",
+  "old": "bukhari:918",
+  "book": "Friday Prayer"
  },
  "bukhari:933": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:933"
+  "score": 0.991,
+  "path": "bukhari:933",
+  "number": "933",
+  "old": "bukhari:933",
+  "book": "Friday Prayer"
  },
  "bukhari:949": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:949"
+  "score": 0.929,
+  "path": "bukhari:949",
+  "number": "949",
+  "old": "bukhari:949",
+  "book": "The Two Festivals (Eids)"
  },
  "bukhari:95": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:95"
+  "score": 1.0,
+  "path": "bukhari:95",
+  "number": "95",
+  "old": "bukhari:95",
+  "book": "Knowledge"
  },
  "bukhari:953": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:953"
+  "score": 1.0,
+  "path": "bukhari:953",
+  "number": "953",
+  "old": "bukhari:953",
+  "book": "The Two Festivals (Eids)"
  },
  "bukhari:994": {
-  "score": 0,
-  "ref": null,
-  "old": "bukhari:994"
+  "score": 1.0,
+  "path": "bukhari:994",
+  "number": "994",
+  "old": "bukhari:994",
+  "book": "Witr Prayer"
  },
  "muslim:1055": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:470a"
+  "score": 1.0,
+  "path": "muslim:470a",
+  "number": "470a",
+  "old": "muslim:470a",
+  "book": "The Book of Prayers"
  },
  "muslim:1090": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:486"
+  "score": 1.0,
+  "path": "muslim:486",
+  "number": "486",
+  "old": "muslim:486",
+  "book": "The Book of Prayers"
  },
  "muslim:1199": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:537a"
+  "score": 1.0,
+  "path": "muslim:537a",
+  "number": "537a",
+  "old": "muslim:537a",
+  "book": "The Book of Mosques and Places of Prayer"
  },
  "muslim:1213": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:543b"
+  "score": 1.0,
+  "path": "muslim:543b",
+  "number": "543b",
+  "old": "muslim:543b",
+  "book": "The Book of Mosques and Places of Prayer"
  },
  "muslim:1238": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:556a"
+  "score": 1.0,
+  "path": "muslim:556a",
+  "number": "556a",
+  "old": "muslim:556a",
+  "book": "The Book of Mosques and Places of Prayer"
  },
  "muslim:1256": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:565"
+  "score": 1.0,
+  "path": "muslim:565",
+  "number": "565",
+  "old": "muslim:565",
+  "book": "The Book of Mosques and Places of Prayer"
  },
  "muslim:1354": {
-  "score": 0,
-  "ref": null,
-  "old": ""
+  "score": 1.0,
+  "path": "muslim/5/190",
+  "number": "598a-b",
+  "old": "",
+  "book": "The Book of Mosques and Places of Prayer"
  },
  "muslim:1448": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:640a"
+  "score": 1.0,
+  "path": "muslim:640a",
+  "number": "640a",
+  "old": "muslim:640a",
+  "book": "The Book of Mosques and Places of Prayer"
  },
  "muslim:1462": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:647a"
+  "score": 1.0,
+  "path": "muslim:647a",
+  "number": "647a",
+  "old": "muslim:647a",
+  "book": "The Book of Mosques and Places of Prayer"
  },
  "muslim:1525": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:670a"
+  "score": 1.0,
+  "path": "muslim:670a",
+  "number": "670a",
+  "old": "muslim:670a",
+  "book": "The Book of Mosques and Places of Prayer"
  },
  "muslim:1562": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:681"
+  "score": 1.0,
+  "path": "muslim:681",
+  "number": "681",
+  "old": "muslim:681",
+  "book": "The Book of Mosques and Places of Prayer"
  },
  "muslim:1565": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:683"
+  "score": 1.0,
+  "path": "muslim:683",
+  "number": "683",
+  "old": "muslim:683",
+  "book": "The Book of Mosques and Places of Prayer"
  },
  "muslim:1717": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:736a"
+  "score": 1.0,
+  "path": "muslim:736a",
+  "number": "736a",
+  "old": "muslim:736a",
+  "book": "The Book of Prayer - Travellers"
  },
  "muslim:1723": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:738a"
+  "score": 1.0,
+  "path": "muslim:738a",
+  "number": "738a",
+  "old": "muslim:738a",
+  "book": "The Book of Prayer - Travellers"
  },
  "muslim:1728": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:739"
+  "score": 1.0,
+  "path": "muslim:739",
+  "number": "739",
+  "old": "muslim:739",
+  "book": "The Book of Prayer - Travellers"
  },
  "muslim:1732": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:743a"
+  "score": 1.0,
+  "path": "muslim:743a",
+  "number": "743a",
+  "old": "muslim:743a",
+  "book": "The Book of Prayer - Travellers"
  },
  "muslim:1788": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:763a"
+  "score": 1.0,
+  "path": "muslim:763a",
+  "number": "763a",
+  "old": "muslim:763a",
+  "book": "The Book of Prayer - Travellers"
  },
  "muslim:1827": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:782a"
+  "score": 1.0,
+  "path": "muslim:782a",
+  "number": "782a",
+  "old": "muslim:782a",
+  "book": "The Book of Prayer - Travellers"
  },
  "muslim:1852": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:793e"
+  "score": 1.0,
+  "path": "muslim:793e",
+  "number": "793e",
+  "old": "muslim:793e",
+  "book": "The Book of Prayer - Travellers"
  },
  "muslim:1949": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:843a"
+  "score": 1.0,
+  "path": "muslim:843a",
+  "number": "843a",
+  "old": "muslim:843a",
+  "book": "The Book of Prayer - Travellers"
  },
  "muslim:2005": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:867a"
+  "score": 1.0,
+  "path": "muslim:867a",
+  "number": "867a",
+  "old": "muslim:867a",
+  "book": "The Book of Prayer - Friday"
  },
  "muslim:2064": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:892d"
+  "score": 1.0,
+  "path": "muslim:892d",
+  "number": "892d",
+  "old": "muslim:892d",
+  "book": "The Book of Prayer - Two Eids"
  },
  "muslim:2076": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:895c"
+  "score": 1.0,
+  "path": "muslim:895c",
+  "number": "895c",
+  "old": "muslim:895c",
+  "book": "The Book of Prayer - Rain"
  },
  "muslim:2083": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:898"
+  "score": 1.0,
+  "path": "muslim:898",
+  "number": "898",
+  "old": "muslim:898",
+  "book": "The Book of Prayer - Rain"
  },
  "muslim:2084": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:899a"
+  "score": 1.0,
+  "path": "muslim:899a",
+  "number": "899a",
+  "old": "muslim:899a",
+  "book": "The Book of Prayer - Rain"
  },
  "muslim:2086": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:899c"
+  "score": 0.996,
+  "path": "muslim:899c",
+  "number": "899c",
+  "old": "muslim:899c",
+  "book": "The Book of Prayer - Rain"
  },
  "muslim:2108": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:906c"
+  "score": 1.0,
+  "path": "muslim:906c",
+  "number": "906c",
+  "old": "muslim:906c",
+  "book": "The Book of Prayer - Eclipses"
  },
  "muslim:2137": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:924"
+  "score": 1.0,
+  "path": "muslim:924",
+  "number": "924",
+  "old": "muslim:924",
+  "book": "The Book of Prayer - Funerals"
  },
  "muslim:2255": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:974a"
+  "score": 1.0,
+  "path": "muslim:974a",
+  "number": "974a",
+  "old": "muslim:974a",
+  "book": "The Book of Prayer - Funerals"
  },
  "muslim:2256": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:974b"
+  "score": 1.0,
+  "path": "muslim:974b",
+  "number": "974b",
+  "old": "muslim:974b",
+  "book": "The Book of Prayer - Funerals"
  },
  "muslim:2259": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:976b"
+  "score": 1.0,
+  "path": "muslim:976b",
+  "number": "976b",
+  "old": "muslim:976b",
+  "book": "The Book of Prayer - Funerals"
  },
  "muslim:2351": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:1017a"
+  "score": 1.0,
+  "path": "muslim:1017a",
+  "number": "1017a",
+  "old": "muslim:1017a",
+  "book": "The Book of Zakat"
  },
  "muslim:2369": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:1025b"
+  "score": 1.0,
+  "path": "muslim:1025b",
+  "number": "1025b",
+  "old": "muslim:1025b",
+  "book": "The Book of Zakat"
  },
  "muslim:2424": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:1053a"
+  "score": 1.0,
+  "path": "muslim:1053a",
+  "number": "1053a",
+  "old": "muslim:1053a",
+  "book": "The Book of Zakat"
  },
  "muslim:2427": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:1055"
+  "score": 1.0,
+  "path": "muslim:1055",
+  "number": "1055",
+  "old": "muslim:1055",
+  "book": "The Book of Zakat"
  },
  "muslim:2491": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:1077"
+  "score": 1.0,
+  "path": "muslim:1077",
+  "number": "1077",
+  "old": "muslim:1077",
+  "book": "The Book of Zakat"
  },
  "muslim:2533": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:1090"
+  "score": 1.0,
+  "path": "muslim:1090",
+  "number": "1090",
+  "old": "muslim:1090",
+  "book": "The Book of Fasting"
  },
  "muslim:2570": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:1104a"
+  "score": 1.0,
+  "path": "muslim:1104a",
+  "number": "1104a",
+  "old": "muslim:1104a",
+  "book": "The Book of Fasting"
  },
  "muslim:2750": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:1162e"
+  "score": 1.0,
+  "path": "muslim:1162e",
+  "number": "1162e",
+  "old": "muslim:1162e",
+  "book": "The Book of Fasting"
  },
  "muslim:2818": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:1187a"
+  "score": 1.0,
+  "path": "muslim:1187a",
+  "number": "1187a",
+  "old": "muslim:1187a",
+  "book": "The Book of Pilgrimage"
  },
  "muslim:321": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:121"
+  "score": 1.0,
+  "path": "muslim:121",
+  "number": "121",
+  "old": "muslim:121",
+  "book": "The Book of Faith"
  },
  "muslim:3403": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:1401"
+  "score": 1.0,
+  "path": "muslim:1401",
+  "number": "1401",
+  "old": "muslim:1401",
+  "book": "The Book of Marriage"
  },
  "muslim:3679": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:1474b"
+  "score": 1.0,
+  "path": "muslim:1474b",
+  "number": "1474b",
+  "old": "muslim:1474b",
+  "book": "The Book of Divorce"
  },
  "muslim:4100": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:715o"
+  "score": 1.0,
+  "path": "muslim:715o",
+  "number": "715o",
+  "old": "muslim:715o",
+  "book": "The Book of Musaqah"
  },
  "muslim:411": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:162a"
+  "score": 1.0,
+  "path": "muslim:162a",
+  "number": "162a",
+  "old": "muslim:162a",
+  "book": "The Book of Faith"
  },
  "muslim:4113": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:1602"
+  "score": 1.0,
+  "path": "muslim:1602",
+  "number": "1602",
+  "old": "muslim:1602",
+  "book": "The Book of Musaqah"
  },
  "muslim:4157": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:1619a"
+  "score": 1.0,
+  "path": "muslim:1619a",
+  "number": "1619a",
+  "old": "muslim:1619a",
+  "book": "The Book of the Rules of Inheritance"
  },
  "muslim:4215": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:1628g"
+  "score": 1.0,
+  "path": "muslim:1628g",
+  "number": "1628g",
+  "old": "muslim:1628g",
+  "book": "The Book of Wills"
  },
  "muslim:4306": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:1659a"
+  "score": 1.0,
+  "path": "muslim:1659a",
+  "number": "1659a",
+  "old": "muslim:1659a",
+  "book": "The Book of Oaths"
  },
  "muslim:4521": {
-  "score": 0,
-  "ref": null,
-  "old": ""
+  "score": 1.0,
+  "path": "muslim:1731a",
+  "number": "1731a",
+  "old": "",
+  "book": "The Book of Jihad and Expeditions"
  },
  "muslim:461": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:186a"
+  "score": 1.0,
+  "path": "muslim:186a",
+  "number": "186a",
+  "old": "muslim:186a",
+  "book": "The Book of Faith"
  },
  "muslim:4612": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:1775a"
+  "score": 1.0,
+  "path": "muslim:1775a",
+  "number": "1775a",
+  "old": "muslim:1775a",
+  "book": "The Book of Jihad and Expeditions"
  },
  "muslim:4619": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:1777"
+  "score": 1.0,
+  "path": "muslim:1777",
+  "number": "1777",
+  "old": "muslim:1777",
+  "book": "The Book of Jihad and Expeditions"
  },
  "muslim:4620": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:1778"
+  "score": 1.0,
+  "path": "muslim:1778",
+  "number": "1778",
+  "old": "muslim:1778",
+  "book": "The Book of Jihad and Expeditions"
  },
  "muslim:4639": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:1787"
+  "score": 1.0,
+  "path": "muslim:1787",
+  "number": "1787",
+  "old": "muslim:1787",
+  "book": "The Book of Jihad and Expeditions"
  },
  "muslim:4640": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:1788"
+  "score": 1.0,
+  "path": "muslim:1788",
+  "number": "1788",
+  "old": "muslim:1788",
+  "book": "The Book of Jihad and Expeditions"
  },
  "muslim:4678": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:1807a"
+  "score": 1.0,
+  "path": "muslim:1807a",
+  "number": "1807a",
+  "old": "muslim:1807a",
+  "book": "The Book of Jihad and Expeditions"
  },
  "muslim:4847": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:1872a"
+  "score": 1.0,
+  "path": "muslim:1872a",
+  "number": "1872a",
+  "old": "muslim:1872a",
+  "book": "The Book on Government"
  },
  "muslim:4856": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:1875a"
+  "score": 1.0,
+  "path": "muslim:1875a",
+  "number": "1875a",
+  "old": "muslim:1875a",
+  "book": "The Book on Government"
  },
  "muslim:4915": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:1901"
+  "score": 1.0,
+  "path": "muslim:1901",
+  "number": "1901",
+  "old": "muslim:1901",
+  "book": "The Book on Government"
  },
  "muslim:4962": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:1928a"
+  "score": 1.0,
+  "path": "muslim:1928a",
+  "number": "1928a",
+  "old": "muslim:1928a",
+  "book": "The Book on Government"
  },
  "muslim:5034": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:1945a"
+  "score": 1.0,
+  "path": "muslim:1945a",
+  "number": "1945a",
+  "old": "muslim:1945a",
+  "book": "The Book of Hunting, Slaughter, and what may be Eaten"
  },
  "muslim:5238": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2009a"
+  "score": 1.0,
+  "path": "muslim:2009a",
+  "number": "2009a",
+  "old": "muslim:2009a",
+  "book": "The Book of Drinks"
  },
  "muslim:5269": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2022a"
+  "score": 1.0,
+  "path": "muslim:2022a",
+  "number": "2022a",
+  "old": "muslim:2022a",
+  "book": "The Book of Drinks"
  },
  "muslim:5286": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2028a"
+  "score": 1.0,
+  "path": "muslim:2028a",
+  "number": "2028a",
+  "old": "muslim:2028a",
+  "book": "The Book of Drinks"
  },
  "muslim:5297": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2032b"
+  "score": 1.0,
+  "path": "muslim:2032b",
+  "number": "2032b",
+  "old": "muslim:2032b",
+  "book": "The Book of Drinks"
  },
  "muslim:5312": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2037"
+  "score": 1.0,
+  "path": "muslim:2037",
+  "number": "2037",
+  "old": "muslim:2037",
+  "book": "The Book of Drinks"
  },
  "muslim:5325": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2041a"
+  "score": 1.0,
+  "path": "muslim:2041a",
+  "number": "2041a",
+  "old": "muslim:2041a",
+  "book": "The Book of Drinks"
  },
  "muslim:5331": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2044a"
+  "score": 1.0,
+  "path": "muslim:2044a",
+  "number": "2044a",
+  "old": "muslim:2044a",
+  "book": "The Book of Drinks"
  },
  "muslim:5332": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2044b"
+  "score": 1.0,
+  "path": "muslim:2044b",
+  "number": "2044b",
+  "old": "muslim:2044b",
+  "book": "The Book of Drinks"
  },
  "muslim:5349": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2050"
+  "score": 1.0,
+  "path": "muslim:2050",
+  "number": "2050",
+  "old": "muslim:2050",
+  "book": "The Book of Drinks"
  },
  "muslim:5352": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2052a"
+  "score": 1.0,
+  "path": "muslim:2052a",
+  "number": "2052a",
+  "old": "muslim:2052a",
+  "book": "The Book of Drinks"
  },
  "muslim:5355": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2052d"
+  "score": 1.0,
+  "path": "muslim:2052d",
+  "number": "2052d",
+  "old": "muslim:2052d",
+  "book": "The Book of Drinks"
  },
  "muslim:5356": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2053a"
+  "score": 1.0,
+  "path": "muslim:2053a",
+  "number": "2053a",
+  "old": "muslim:2053a",
+  "book": "The Book of Drinks"
  },
  "muslim:5362": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2055a"
+  "score": 1.0,
+  "path": "muslim:2055a",
+  "number": "2055a",
+  "old": "muslim:2055a",
+  "book": "The Book of Drinks"
  },
  "muslim:5380": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2064a"
+  "score": 1.0,
+  "path": "muslim:2064a",
+  "number": "2064a",
+  "old": "muslim:2064a",
+  "book": "The Book of Drinks"
  },
  "muslim:5427": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2075a"
+  "score": 1.0,
+  "path": "muslim:2075a",
+  "number": "2075a",
+  "old": "muslim:2075a",
+  "book": "The Book of Clothes and Adornment"
  },
  "muslim:5441": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2079b"
+  "score": 1.0,
+  "path": "muslim:2079b",
+  "number": "2079b",
+  "old": "muslim:2079b",
+  "book": "The Book of Clothes and Adornment"
  },
  "muslim:5443": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2080b"
+  "score": 1.0,
+  "path": "muslim:2080b",
+  "number": "2080b",
+  "old": "muslim:2080b",
+  "book": "The Book of Clothes and Adornment"
  },
  "muslim:5447": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2082b"
+  "score": 1.0,
+  "path": "muslim:2082b",
+  "number": "2082b",
+  "old": "muslim:2082b",
+  "book": "The Book of Clothes and Adornment"
  },
  "muslim:5473": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2091a"
+  "score": 1.0,
+  "path": "muslim:2091a",
+  "number": "2091a",
+  "old": "muslim:2091a",
+  "book": "The Book of Clothes and Adornment"
  },
  "muslim:5504": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2100a"
+  "score": 1.0,
+  "path": "muslim:2100a",
+  "number": "2100a",
+  "old": "muslim:2100a",
+  "book": "The Book of Clothes and Adornment"
  },
  "muslim:5553": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2118"
+  "score": 1.0,
+  "path": "muslim:2118",
+  "number": "2118",
+  "old": "muslim:2118",
+  "book": "The Book of Clothes and Adornment"
  },
  "muslim:5556": {
-  "score": 0,
-  "ref": null,
-  "old": ""
+  "score": 1.0,
+  "path": "muslim:2119c",
+  "number": "2119c",
+  "old": "",
+  "book": "The Book of Clothes and Adornment"
  },
  "muslim:5558": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2119e"
+  "score": 1.0,
+  "path": "muslim:2119e",
+  "number": "2119e",
+  "old": "muslim:2119e",
+  "book": "The Book of Clothes and Adornment"
  },
  "muslim:5612": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2144a"
+  "score": 1.0,
+  "path": "muslim:2144a",
+  "number": "2144a",
+  "old": "muslim:2144a",
+  "book": "The Book of Manners and Etiquette"
  },
  "muslim:5663": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2168a"
+  "score": 1.0,
+  "path": "muslim:2168a",
+  "number": "2168a",
+  "old": "muslim:2168a",
+  "book": "The Book of Greetings"
  },
  "muslim:5705": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2190a"
+  "score": 1.0,
+  "path": "muslim:2190a",
+  "number": "2190a",
+  "old": "muslim:2190a",
+  "book": "The Book of Greetings"
  },
  "muslim:5714": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2192a"
+  "score": 1.0,
+  "path": "muslim:2192a",
+  "number": "2192a",
+  "old": "muslim:2192a",
+  "book": "The Book of Greetings"
  },
  "muslim:5719": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2194"
+  "score": 1.0,
+  "path": "muslim:2194",
+  "number": "2194",
+  "old": "muslim:2194",
+  "book": "The Book of Greetings"
  },
  "muslim:5743": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2205b"
+  "score": 1.0,
+  "path": "muslim:2205b",
+  "number": "2205b",
+  "old": "muslim:2205b",
+  "book": "The Book of Greetings"
  },
  "muslim:5761": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2213"
+  "score": 1.0,
+  "path": "muslim:2213",
+  "number": "2213",
+  "old": "muslim:2213",
+  "book": "The Book of Greetings"
  },
  "muslim:5802": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2223c"
+  "score": 1.0,
+  "path": "muslim:2223c",
+  "number": "2223c",
+  "old": "muslim:2223c",
+  "book": "The Book of Greetings"
  },
  "muslim:5835": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2234a"
+  "score": 1.0,
+  "path": "muslim:2234a",
+  "number": "2234a",
+  "old": "muslim:2234a",
+  "book": "The Book of Greetings"
  },
  "muslim:5885": {
-  "score": 0,
-  "ref": null,
-  "old": ""
+  "score": 1.0,
+  "path": "muslim:2255a",
+  "number": "2255a",
+  "old": "",
+  "book": "The Book of Poetry"
  },
  "muslim:5888": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2256a"
+  "score": 1.0,
+  "path": "muslim:2256a",
+  "number": "2256a",
+  "old": "muslim:2256a",
+  "book": "The Book of Poetry"
  },
  "muslim:591": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:253b"
+  "score": 1.0,
+  "path": "muslim:253b",
+  "number": "253b",
+  "old": "muslim:253b",
+  "book": "The Book of Purification"
  },
  "muslim:5948": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:1392b"
+  "score": 1.0,
+  "path": "muslim:1392b",
+  "number": "1392b",
+  "old": "muslim:1392b",
+  "book": "The Book of Virtues"
  },
  "muslim:6015": {
-  "score": 0,
-  "ref": null,
-  "old": ""
+  "score": 1.0,
+  "path": "muslim:2310a",
+  "number": "2310a",
+  "old": "",
+  "book": "The Book of Virtues"
  },
  "muslim:6016": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2309e"
+  "score": 1.0,
+  "path": "muslim:2310a",
+  "number": "2310a",
+  "old": "muslim:2309e",
+  "book": "The Book of Virtues"
  },
  "muslim:6018": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2311a"
+  "score": 1.0,
+  "path": "muslim:2311a",
+  "number": "2311a",
+  "old": "muslim:2311a",
+  "book": "The Book of Virtues"
  },
  "muslim:6026": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2316"
+  "score": 1.0,
+  "path": "muslim:2316",
+  "number": "2316",
+  "old": "muslim:2316",
+  "book": "The Book of Virtues"
  },
  "muslim:6033": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2321a"
+  "score": 1.0,
+  "path": "muslim:2321a",
+  "number": "2321a",
+  "old": "muslim:2321a",
+  "book": "The Book of Virtues"
  },
  "muslim:6035": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2322"
+  "score": 1.0,
+  "path": "muslim:2322",
+  "number": "2322",
+  "old": "muslim:2322",
+  "book": "The Book of Virtues"
  },
  "muslim:6042": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2324"
+  "score": 1.0,
+  "path": "muslim:2324",
+  "number": "2324",
+  "old": "muslim:2324",
+  "book": "The Book of Virtues"
  },
  "muslim:6043": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2325"
+  "score": 1.0,
+  "path": "muslim:2325",
+  "number": "2325",
+  "old": "muslim:2325",
+  "book": "The Book of Virtues"
  },
  "muslim:6044": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2326"
+  "score": 1.0,
+  "path": "muslim:2326",
+  "number": "2326",
+  "old": "muslim:2326",
+  "book": "The Book of Virtues"
  },
  "muslim:6045": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2327a"
+  "score": 1.0,
+  "path": "muslim:2327a",
+  "number": "2327a",
+  "old": "muslim:2327a",
+  "book": "The Book of Virtues"
  },
  "muslim:6067": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2338a"
+  "score": 1.0,
+  "path": "muslim:2338a",
+  "number": "2338a",
+  "old": "muslim:2338a",
+  "book": "The Book of Virtues"
  },
  "muslim:6077": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2341e"
+  "score": 1.0,
+  "path": "muslim:2341e",
+  "number": "2341e",
+  "old": "muslim:2341e",
+  "book": "The Book of Virtues"
  },
  "muslim:6089": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2347a"
+  "score": 1.0,
+  "path": "muslim:2347a",
+  "number": "2347a",
+  "old": "muslim:2347a",
+  "book": "The Book of Virtues"
  },
  "muslim:6128": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2363"
+  "score": 1.0,
+  "path": "muslim:2363",
+  "number": "2363",
+  "old": "muslim:2363",
+  "book": "The Book of Virtues"
  },
  "muslim:617": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:268b"
+  "score": 1.0,
+  "path": "muslim:268b",
+  "number": "268b",
+  "old": "muslim:268b",
+  "book": "The Book of Purification"
  },
  "muslim:6230": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2410a"
+  "score": 1.0,
+  "path": "muslim:2410a",
+  "number": "2410a",
+  "old": "muslim:2410a",
+  "book": "The Book of the Merits of the Companions"
  },
  "muslim:6257": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2421b"
+  "score": 1.0,
+  "path": "muslim:2421b",
+  "number": "2421b",
+  "old": "muslim:2421b",
+  "book": "The Book of the Merits of the Companions"
  },
  "muslim:6268": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2428a"
+  "score": 1.0,
+  "path": "muslim:2428a",
+  "number": "2428a",
+  "old": "muslim:2428a",
+  "book": "The Book of the Merits of the Companions"
  },
  "muslim:6278": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2435b"
+  "score": 1.0,
+  "path": "muslim:2435b",
+  "number": "2435b",
+  "old": "muslim:2435b",
+  "book": "The Book of the Merits of the Companions"
  },
  "muslim:6280": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2435d"
+  "score": 1.0,
+  "path": "muslim:2435d",
+  "number": "2435d",
+  "old": "muslim:2435d",
+  "book": "The Book of the Merits of the Companions"
  },
  "muslim:6285": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2439a"
+  "score": 1.0,
+  "path": "muslim:2439a",
+  "number": "2439a",
+  "old": "muslim:2439a",
+  "book": "The Book of the Merits of the Companions"
  },
  "muslim:6287": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2440a"
+  "score": 1.0,
+  "path": "muslim:2440a",
+  "number": "2440a",
+  "old": "muslim:2440a",
+  "book": "The Book of the Merits of the Companions"
  },
  "muslim:6290": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2442a"
+  "score": 1.0,
+  "path": "muslim:2442a",
+  "number": "2442a",
+  "old": "muslim:2442a",
+  "book": "The Book of the Merits of the Companions"
  },
  "muslim:6297": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2444e"
+  "score": 1.0,
+  "path": "muslim:2444e",
+  "number": "2444e",
+  "old": "muslim:2444e",
+  "book": "The Book of the Merits of the Companions"
  },
  "muslim:6348": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2468a"
+  "score": 1.0,
+  "path": "muslim:2468a",
+  "number": "2468a",
+  "old": "muslim:2468a",
+  "book": "The Book of the Merits of the Companions"
  },
  "muslim:6364": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2475b"
+  "score": 1.0,
+  "path": "muslim:2475b",
+  "number": "2475b",
+  "old": "muslim:2475b",
+  "book": "The Book of the Merits of the Companions"
  },
  "muslim:6378": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2482a"
+  "score": 1.0,
+  "path": "muslim:2482a",
+  "number": "2482a",
+  "old": "muslim:2482a",
+  "book": "The Book of the Merits of the Companions"
  },
  "muslim:6396": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2491"
+  "score": 1.0,
+  "path": "muslim:2491",
+  "number": "2491",
+  "old": "muslim:2491",
+  "book": "The Book of the Merits of the Companions"
  },
  "muslim:6406": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2498"
+  "score": 1.0,
+  "path": "muslim:2498",
+  "number": "2498",
+  "old": "muslim:2498",
+  "book": "The Book of the Merits of the Companions"
  },
  "muslim:6418": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2509a"
+  "score": 1.0,
+  "path": "muslim:2509a",
+  "number": "2509a",
+  "old": "muslim:2509a",
+  "book": "The Book of the Merits of the Companions"
  },
  "muslim:6604": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2595a"
+  "score": 1.0,
+  "path": "muslim:2595a",
+  "number": "2595a",
+  "old": "muslim:2595a",
+  "book": "The Book of Virtue, Enjoining Good Manners, and Joining of the Ties of Kinship"
  },
  "muslim:661": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:285"
+  "score": 1.0,
+  "path": "muslim:285",
+  "number": "285",
+  "old": "muslim:285",
+  "book": "The Book of Purification"
  },
  "muslim:662": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:286a"
+  "score": 1.0,
+  "path": "muslim:286a",
+  "number": "286a",
+  "old": "muslim:286a",
+  "book": "The Book of Purification"
  },
  "muslim:6627": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2603"
+  "score": 1.0,
+  "path": "muslim:2603",
+  "number": "2603",
+  "old": "muslim:2603",
+  "book": "The Book of Virtue, Enjoining Good Manners, and Joining of the Ties of Kinship"
  },
  "muslim:684": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:297a"
+  "score": 1.0,
+  "path": "muslim:297a",
+  "number": "297a",
+  "old": "muslim:297a",
+  "book": "The Book of Menstruation"
  },
  "muslim:6887": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2711"
+  "score": 1.0,
+  "path": "muslim:2711",
+  "number": "2711",
+  "old": "muslim:2711",
+  "book": "The Book Pertaining to the Remembrance of Allah, Supplication, Repentance and Seeking Forgiveness"
  },
  "muslim:6913": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2726a"
+  "score": 1.0,
+  "path": "muslim:2726a",
+  "number": "2726a",
+  "old": "muslim:2726a",
+  "book": "The Book Pertaining to the Remembrance of Allah, Supplication, Repentance and Seeking Forgiveness"
  },
  "muslim:692": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:300"
+  "score": 1.0,
+  "path": "muslim:300",
+  "number": "300",
+  "old": "muslim:300",
+  "book": "The Book of Menstruation"
  },
  "muslim:693": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:301"
+  "score": 1.0,
+  "path": "muslim:301",
+  "number": "301",
+  "old": "muslim:301",
+  "book": "The Book of Menstruation"
  },
  "muslim:732": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:321d"
+  "score": 1.0,
+  "path": "muslim:321d",
+  "number": "321d",
+  "old": "muslim:321d",
+  "book": "The Book of Menstruation"
  },
  "muslim:7509": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2493b"
+  "score": 1.0,
+  "path": "muslim:2493b",
+  "number": "2493b",
+  "old": "muslim:2493b",
+  "book": "The Book of Zuhd and Softening of Hearts"
  },
  "muslim:7512": {
-  "score": 0,
-  "ref": null,
-  "old": ""
+  "score": 1.0,
+  "path": "muslim/55/94",
+  "number": "3006-3014",
+  "old": "",
+  "book": "The Book of Zuhd and Softening of Hearts"
  },
  "muslim:7521": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:2009c"
+  "score": 1.0,
+  "path": "muslim:2009c",
+  "number": "2009c",
+  "old": "muslim:2009c",
+  "book": "The Book of Zuhd and Softening of Hearts"
  },
  "muslim:774": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:342"
+  "score": 1.0,
+  "path": "muslim:342",
+  "number": "342",
+  "old": "muslim:342",
+  "book": "The Book of Menstruation"
  },
  "muslim:816": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:367a"
+  "score": 1.0,
+  "path": "muslim:367a",
+  "number": "367a",
+  "old": "muslim:367a",
+  "book": "The Book of Menstruation"
  },
  "muslim:826": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:373"
+  "score": 1.0,
+  "path": "muslim:373",
+  "number": "373",
+  "old": "muslim:373",
+  "book": "The Book of Menstruation"
  },
  "muslim:849": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:384"
+  "score": 1.0,
+  "path": "muslim:384",
+  "number": "384",
+  "old": "muslim:384",
+  "book": "The Book of Prayers"
  },
  "muslim:936": {
-  "score": 0,
-  "ref": null,
-  "old": "muslim:418a"
+  "score": 1.0,
+  "path": "muslim:418a",
+  "number": "418a",
+  "old": "muslim:418a",
+  "book": "The Book of Prayers"
  },
  "shamail:1": {
-  "score": 0,
-  "ref": null,
+  "score": 0.973,
+  "path": "shamail:1",
+  "number": "1",
   "old": ""
  },
  "shamail:106": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:109",
+  "number": "109",
   "old": ""
  },
  "shamail:113": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:116",
+  "number": "116",
   "old": ""
  },
  "shamail:115": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:118",
+  "number": "118",
   "old": ""
  },
  "shamail:116": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:119",
+  "number": "119",
   "old": ""
  },
  "shamail:12": {
-  "score": 0,
-  "ref": null,
+  "score": 0.996,
+  "path": "shamail:13",
+  "number": "13",
   "old": ""
  },
  "shamail:129": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:132",
+  "number": "132",
   "old": ""
  },
  "shamail:132": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:135",
+  "number": "135",
   "old": ""
  },
  "shamail:136": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:140",
+  "number": "140",
   "old": ""
  },
  "shamail:137": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:141",
+  "number": "141",
   "old": ""
  },
  "shamail:14": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:15",
+  "number": "15",
   "old": ""
  },
  "shamail:140": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:144",
+  "number": "144",
   "old": ""
  },
  "shamail:146": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:150",
+  "number": "150",
   "old": ""
  },
  "shamail:155": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:159",
+  "number": "159",
   "old": ""
  },
  "shamail:158": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:162",
+  "number": "162",
   "old": ""
  },
  "shamail:161": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:165",
+  "number": "165",
   "old": ""
  },
  "shamail:164": {
-  "score": 0,
-  "ref": null,
+  "score": 0.979,
+  "path": "shamail:168",
+  "number": "168",
   "old": ""
  },
  "shamail:165": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:169",
+  "number": "169",
   "old": ""
  },
  "shamail:174": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:178",
+  "number": "178",
   "old": ""
  },
  "shamail:178": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:182",
+  "number": "182",
   "old": ""
  },
  "shamail:192": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:196",
+  "number": "196",
   "old": ""
  },
  "shamail:193": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:197",
+  "number": "197",
   "old": ""
  },
  "shamail:196": {
-  "score": 0,
-  "ref": null,
-  "old": ""
+  "score": 0.663,
+  "path": "shamail:200",
+  "number": "200",
+  "old": "",
+  "text": "Abu Huraira said: \u201cWhen the people saw the first fruit [of the season], they used to bring it to Allah\u2019s Messenger (Allah bless him and give him peace), and when he received it, Allah\u2019s Messenger would say (Allah bless him and give him peace): \u2018O Allah, grant us blessing in our fruits, grant us blessing in our city, and grant us blessing in our measure of grain and our bushel! O Allah, Abraham is Your servant. Your Bosom Friend [Khalil] and Your Prophet, and I am Your servant and Your Prophet. He supplicated You on behalf of Mecca, and I supplicate You on behalf of Medina, for the like of what he supplicated You for on behalf of Mecca, and the like thereof as well!\u2019 Then he would summon the youngest child he saw and give him that fruit.\u201d"
  },
  "shamail:197": {
-  "score": 0,
-  "ref": null,
+  "score": 0.986,
+  "path": "shamail:201",
+  "number": "201",
   "old": ""
  },
  "shamail:199": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:203",
+  "number": "203",
   "old": ""
  },
  "shamail:205": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:209",
+  "number": "209",
   "old": ""
  },
  "shamail:211": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:215",
+  "number": "215",
   "old": ""
  },
  "shamail:217": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:222",
+  "number": "222",
   "old": ""
  },
  "shamail:218": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:223",
+  "number": "223",
   "old": ""
  },
  "shamail:219": {
-  "score": 0,
-  "ref": null,
+  "score": 0.959,
+  "path": "shamail:224",
+  "number": "224",
   "old": ""
  },
  "shamail:221": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:226",
+  "number": "226",
   "old": ""
  },
  "shamail:223": {
-  "score": 0,
-  "ref": null,
+  "score": 0.994,
+  "path": "shamail:228",
+  "number": "228",
   "old": ""
  },
  "shamail:230": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:235",
+  "number": "235",
   "old": ""
  },
  "shamail:231": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:236",
+  "number": "236",
   "old": ""
  },
  "shamail:232": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:237",
+  "number": "237",
   "old": ""
  },
  "shamail:233": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:238",
+  "number": "238",
   "old": ""
  },
  "shamail:234": {
-  "score": 0,
-  "ref": null,
+  "score": 0.949,
+  "path": "shamail:239",
+  "number": "239",
   "old": ""
  },
  "shamail:235": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:240",
+  "number": "240",
   "old": ""
  },
  "shamail:237": {
-  "score": 0,
-  "ref": null,
+  "score": 0.966,
+  "path": "shamail:242",
+  "number": "242",
   "old": ""
  },
  "shamail:238": {
-  "score": 0,
-  "ref": null,
+  "score": 0.987,
+  "path": "shamail:244",
+  "number": "244",
   "old": ""
  },
  "shamail:240": {
-  "score": 0,
-  "ref": null,
+  "score": 0.981,
+  "path": "shamail:246",
+  "number": "246",
   "old": ""
  },
  "shamail:246": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:253",
+  "number": "253",
   "old": ""
  },
  "shamail:251": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:259",
+  "number": "259",
   "old": ""
  },
  "shamail:252": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:260",
+  "number": "260",
   "old": ""
  },
  "shamail:255": {
-  "score": 0,
-  "ref": null,
+  "score": 0.964,
+  "path": "shamail:263",
+  "number": "263",
   "old": ""
  },
  "shamail:258": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:266",
+  "number": "266",
   "old": ""
  },
  "shamail:26": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:27",
+  "number": "27",
   "old": ""
  },
  "shamail:266": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:275",
+  "number": "275",
   "old": ""
  },
  "shamail:271": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:281",
+  "number": "281",
   "old": ""
  },
  "shamail:298": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:309",
+  "number": "309",
   "old": ""
  },
  "shamail:310": {
-  "score": 0,
-  "ref": null,
+  "score": 0.99,
+  "path": "shamail:321",
+  "number": "321",
   "old": ""
  },
  "shamail:312": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:323",
+  "number": "323",
   "old": ""
  },
  "shamail:313": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:324",
+  "number": "324",
   "old": ""
  },
  "shamail:317": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:328",
+  "number": "328",
   "old": ""
  },
  "shamail:32": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:33",
+  "number": "33",
   "old": ""
  },
  "shamail:321": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:332",
+  "number": "332",
   "old": ""
  },
  "shamail:324": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:335",
+  "number": "335",
   "old": ""
  },
  "shamail:329": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:340",
+  "number": "340",
   "old": ""
  },
  "shamail:330": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:341",
+  "number": "341",
   "old": ""
  },
  "shamail:333": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:344",
+  "number": "344",
   "old": ""
  },
  "shamail:335": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:346",
+  "number": "346",
   "old": ""
  },
  "shamail:336": {
-  "score": 0,
-  "ref": null,
+  "score": 0.989,
+  "path": "shamail:347",
+  "number": "347",
   "old": ""
  },
  "shamail:339": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:350",
+  "number": "350",
   "old": ""
  },
  "shamail:341": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:352",
+  "number": "352",
   "old": ""
  },
  "shamail:342": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:353",
+  "number": "353",
   "old": ""
  },
  "shamail:343": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:354",
+  "number": "354",
   "old": ""
  },
  "shamail:344": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:355",
+  "number": "355",
   "old": ""
  },
  "shamail:346": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:357",
+  "number": "357",
   "old": ""
  },
  "shamail:35": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:36",
+  "number": "36",
   "old": ""
  },
  "shamail:358": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:372",
+  "number": "372",
   "old": ""
  },
  "shamail:359": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:373",
+  "number": "373",
   "old": ""
  },
  "shamail:362": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:376",
+  "number": "376",
   "old": ""
  },
  "shamail:37": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:38",
+  "number": "38",
   "old": ""
  },
  "shamail:370": {
-  "score": 0,
-  "ref": null,
+  "score": 0.973,
+  "path": "shamail:384",
+  "number": "384",
   "old": ""
  },
  "shamail:371": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:386",
+  "number": "386",
   "old": ""
  },
  "shamail:373": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:388",
+  "number": "388",
   "old": ""
  },
  "shamail:40": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:41",
+  "number": "41",
   "old": ""
  },
  "shamail:50": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:51",
+  "number": "51",
   "old": ""
  },
  "shamail:56": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:57",
+  "number": "57",
   "old": ""
  },
  "shamail:6": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:7",
+  "number": "7",
   "old": ""
  },
  "shamail:60": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:61",
+  "number": "61",
   "old": ""
  },
  "shamail:7": {
-  "score": 0,
-  "ref": null,
+  "score": 0.992,
+  "path": "shamail:8",
+  "number": "8",
   "old": ""
  },
  "shamail:91": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:92",
+  "number": "92",
   "old": ""
  },
  "shamail:96": {
-  "score": 0,
-  "ref": null,
+  "score": 1.0,
+  "path": "shamail:98",
+  "number": "98",
   "old": ""
  }
 }

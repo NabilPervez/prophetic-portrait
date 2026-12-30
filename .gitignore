@@ -7,3 +7,5 @@ findings/themes/
 __pycache__/
 node_modules/
 .hallmark/
+.claude/
+.netlify/
