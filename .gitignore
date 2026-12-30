@@ -1,0 +1,9 @@
+# Downloaded or rebuilt by prepare.py, verify.py and match_links.py
+data/*
+!data/links.json
+shards/
+findings/sources/
+findings/themes/
+__pycache__/
+node_modules/
+.hallmark/

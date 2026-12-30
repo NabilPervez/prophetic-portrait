@@ -1,0 +1,1 @@
+deep-009.jsonl | 1 | quote not in hadith | {"id": "bukhari:1786", "theme": "home-family", "kind": "moment", "trait": "He ordered Abdur Rahman to take Aisha out to at-Tan'im so she could make up the umra 

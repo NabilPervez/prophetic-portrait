@@ -1,0 +1,2862 @@
+{
+ "adab:1046": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:1056": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:1142": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:1157": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:1158": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:1166": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:1179": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:1186": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:120": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:1208": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:1209": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:1214": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:1298": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:1318": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:156": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:158": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:232": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:243": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:250": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:251": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:255": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:265": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:268": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:269": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:278": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:279": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:304": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:322": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:364": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:366": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:370": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:378": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:432": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:439": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:452": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:460": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:464": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:512": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:514": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:522": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:540": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:542": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:543": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:573": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:612": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:613": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:623": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:681": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:685": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:688": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:697": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:756": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:787": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:794": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:802": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:849": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:85": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:854": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:869": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:871": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:880": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:91": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:915": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:948": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:949": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "adab:954": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "bukhari:1119": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:1119"
+ },
+ "bukhari:1132": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:1132"
+ },
+ "bukhari:1133": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:1133"
+ },
+ "bukhari:1135": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:1135"
+ },
+ "bukhari:1136": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:1136"
+ },
+ "bukhari:1141": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:1141"
+ },
+ "bukhari:1146": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:1146"
+ },
+ "bukhari:1148": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:1148"
+ },
+ "bukhari:1160": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:1160"
+ },
+ "bukhari:1161": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:1161"
+ },
+ "bukhari:1198": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:1198"
+ },
+ "bukhari:1205": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:1205"
+ },
+ "bukhari:1277": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:1277"
+ },
+ "bukhari:1283": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:1283"
+ },
+ "bukhari:1303": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:1303"
+ },
+ "bukhari:1337": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:1337"
+ },
+ "bukhari:1389": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:1389"
+ },
+ "bukhari:1430": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:1430"
+ },
+ "bukhari:1502": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:1502"
+ },
+ "bukhari:1753": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:1753"
+ },
+ "bukhari:1800": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:1800"
+ },
+ "bukhari:183": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:183"
+ },
+ "bukhari:1831": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:1831"
+ },
+ "bukhari:1886": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:1886"
+ },
+ "bukhari:1887": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:1887"
+ },
+ "bukhari:190": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:190"
+ },
+ "bukhari:1936": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:1936"
+ },
+ "bukhari:1973": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:1973"
+ },
+ "bukhari:198": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:198"
+ },
+ "bukhari:2013": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:2013"
+ },
+ "bukhari:2093": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:2093"
+ },
+ "bukhari:2105": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:2105"
+ },
+ "bukhari:2122": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:2122"
+ },
+ "bukhari:2125": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:2125"
+ },
+ "bukhari:2235": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:2235"
+ },
+ "bukhari:2309": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:2309"
+ },
+ "bukhari:2366": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:2366"
+ },
+ "bukhari:240": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:240"
+ },
+ "bukhari:2432": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:2432"
+ },
+ "bukhari:2439": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:2439"
+ },
+ "bukhari:245": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:245"
+ },
+ "bukhari:2468": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:2468"
+ },
+ "bukhari:2567": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:2567"
+ },
+ "bukhari:2575": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:2575"
+ },
+ "bukhari:2576": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:2576"
+ },
+ "bukhari:2582": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:2582"
+ },
+ "bukhari:2602": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:2602"
+ },
+ "bukhari:2614": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:2614"
+ },
+ "bukhari:2650": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:2650"
+ },
+ "bukhari:2718": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:2718"
+ },
+ "bukhari:2731": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:2731"
+ },
+ "bukhari:2754": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:2754"
+ },
+ "bukhari:2758": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:2758"
+ },
+ "bukhari:2768": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:2768"
+ },
+ "bukhari:2802": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:2802"
+ },
+ "bukhari:2837": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:2837"
+ },
+ "bukhari:2861": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:2861"
+ },
+ "bukhari:2889": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:2889"
+ },
+ "bukhari:2893": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:2893"
+ },
+ "bukhari:2908": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:2908"
+ },
+ "bukhari:2911": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:2911"
+ },
+ "bukhari:2916": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:2916"
+ },
+ "bukhari:2937": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:2937"
+ },
+ "bukhari:2947": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:2947"
+ },
+ "bukhari:2950": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:2950"
+ },
+ "bukhari:3001": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3001"
+ },
+ "bukhari:3020": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3020"
+ },
+ "bukhari:3034": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3034"
+ },
+ "bukhari:3071": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3071"
+ },
+ "bukhari:3097": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3097"
+ },
+ "bukhari:3100": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3100"
+ },
+ "bukhari:3107": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3107"
+ },
+ "bukhari:3108": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3108"
+ },
+ "bukhari:3109": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3109"
+ },
+ "bukhari:3147": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3147"
+ },
+ "bukhari:3148": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3148"
+ },
+ "bukhari:3150": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3150"
+ },
+ "bukhari:3185": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3185"
+ },
+ "bukhari:3206": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3206"
+ },
+ "bukhari:3220": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3220"
+ },
+ "bukhari:3317": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3317"
+ },
+ "bukhari:3355": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3355"
+ },
+ "bukhari:3406": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3406"
+ },
+ "bukhari:344": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:344"
+ },
+ "bukhari:3445": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3445"
+ },
+ "bukhari:3547": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3547"
+ },
+ "bukhari:3550": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3550"
+ },
+ "bukhari:3551": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3551"
+ },
+ "bukhari:3552": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3552"
+ },
+ "bukhari:3558": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3558"
+ },
+ "bukhari:3561": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3561"
+ },
+ "bukhari:3562": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3562"
+ },
+ "bukhari:3563": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3563"
+ },
+ "bukhari:3568": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3568"
+ },
+ "bukhari:3569": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3569"
+ },
+ "bukhari:3571": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3571"
+ },
+ "bukhari:3616": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3616"
+ },
+ "bukhari:3623": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3623"
+ },
+ "bukhari:3625": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3625"
+ },
+ "bukhari:3662": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3662"
+ },
+ "bukhari:3705": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3705"
+ },
+ "bukhari:3752": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3752"
+ },
+ "bukhari:3759": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3759"
+ },
+ "bukhari:3811": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3811"
+ },
+ "bukhari:3816": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3816"
+ },
+ "bukhari:3856": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3856"
+ },
+ "bukhari:3917": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3917"
+ },
+ "bukhari:3944": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:3944"
+ },
+ "bukhari:4003": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:4003"
+ },
+ "bukhari:4070": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:4070"
+ },
+ "bukhari:4075": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:4075"
+ },
+ "bukhari:4101": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:4101"
+ },
+ "bukhari:4104": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:4104"
+ },
+ "bukhari:4177": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:4177"
+ },
+ "bukhari:4205": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:4205"
+ },
+ "bukhari:4232": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:4232"
+ },
+ "bukhari:4250": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:4250"
+ },
+ "bukhari:426": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:426"
+ },
+ "bukhari:4323": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:4323"
+ },
+ "bukhari:4333": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:4333"
+ },
+ "bukhari:4358": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:4358"
+ },
+ "bukhari:4418": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:4418"
+ },
+ "bukhari:4428": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:4428"
+ },
+ "bukhari:4431": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:4431"
+ },
+ "bukhari:4437": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:4437"
+ },
+ "bukhari:4438": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:4438"
+ },
+ "bukhari:4439": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:4439"
+ },
+ "bukhari:4440": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:4440"
+ },
+ "bukhari:4448": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:4448"
+ },
+ "bukhari:4462": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:4462"
+ },
+ "bukhari:4467": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:4467"
+ },
+ "bukhari:4566": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:4566"
+ },
+ "bukhari:4571": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:4571"
+ },
+ "bukhari:458": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:458"
+ },
+ "bukhari:4582": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:4582"
+ },
+ "bukhari:4677": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:4677"
+ },
+ "bukhari:4712": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:4712"
+ },
+ "bukhari:475": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:475"
+ },
+ "bukhari:4750": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:4750"
+ },
+ "bukhari:4828": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:4828"
+ },
+ "bukhari:4837": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:4837"
+ },
+ "bukhari:4877": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:4877"
+ },
+ "bukhari:4889": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:4889"
+ },
+ "bukhari:4913": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:4913"
+ },
+ "bukhari:5017": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5017"
+ },
+ "bukhari:5050": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5050"
+ },
+ "bukhari:5162": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5162"
+ },
+ "bukhari:5166": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5166"
+ },
+ "bukhari:5178": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5178"
+ },
+ "bukhari:5181": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5181"
+ },
+ "bukhari:5189": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5189"
+ },
+ "bukhari:5191": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5191"
+ },
+ "bukhari:520": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:520"
+ },
+ "bukhari:5217": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5217"
+ },
+ "bukhari:5225": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5225"
+ },
+ "bukhari:5228": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5228"
+ },
+ "bukhari:5268": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5268"
+ },
+ "bukhari:5357": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5357"
+ },
+ "bukhari:5366": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5366"
+ },
+ "bukhari:5374": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5374"
+ },
+ "bukhari:5383": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5383"
+ },
+ "bukhari:5391": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5391"
+ },
+ "bukhari:5413": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5413"
+ },
+ "bukhari:5414": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5414"
+ },
+ "bukhari:5425": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5425"
+ },
+ "bukhari:5431": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5431"
+ },
+ "bukhari:5443": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5443"
+ },
+ "bukhari:5537": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5537"
+ },
+ "bukhari:5611": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5611"
+ },
+ "bukhari:5620": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5620"
+ },
+ "bukhari:5637": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5637"
+ },
+ "bukhari:5646": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5646"
+ },
+ "bukhari:5682": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5682"
+ },
+ "bukhari:5683": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5683"
+ },
+ "bukhari:5713": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5713"
+ },
+ "bukhari:5735": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5735"
+ },
+ "bukhari:5748": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5748"
+ },
+ "bukhari:5751": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5751"
+ },
+ "bukhari:5801": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5801"
+ },
+ "bukhari:5809": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5809"
+ },
+ "bukhari:5810": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5810"
+ },
+ "bukhari:5813": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5813"
+ },
+ "bukhari:5817": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5817"
+ },
+ "bukhari:5818": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5818"
+ },
+ "bukhari:5843": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5843"
+ },
+ "bukhari:5854": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5854"
+ },
+ "bukhari:5857": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5857"
+ },
+ "bukhari:5861": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5861"
+ },
+ "bukhari:5862": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5862"
+ },
+ "bukhari:5866": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5866"
+ },
+ "bukhari:590": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:590"
+ },
+ "bukhari:5901": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5901"
+ },
+ "bukhari:5903": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5903"
+ },
+ "bukhari:5907": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5907"
+ },
+ "bukhari:5908": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5908"
+ },
+ "bukhari:5923": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5923"
+ },
+ "bukhari:5924": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5924"
+ },
+ "bukhari:5929": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5929"
+ },
+ "bukhari:599": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:599"
+ },
+ "bukhari:5993": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5993"
+ },
+ "bukhari:5996": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:5996"
+ },
+ "bukhari:6003": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6003"
+ },
+ "bukhari:6031": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6031"
+ },
+ "bukhari:6032": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6032"
+ },
+ "bukhari:6033": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6033"
+ },
+ "bukhari:6034": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6034"
+ },
+ "bukhari:6038": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6038"
+ },
+ "bukhari:6039": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6039"
+ },
+ "bukhari:6072": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6072"
+ },
+ "bukhari:6088": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6088"
+ },
+ "bukhari:6089": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6089"
+ },
+ "bukhari:6090": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6090"
+ },
+ "bukhari:6092": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6092"
+ },
+ "bukhari:6093": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6093"
+ },
+ "bukhari:6126": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6126"
+ },
+ "bukhari:6129": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6129"
+ },
+ "bukhari:6130": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6130"
+ },
+ "bukhari:6147": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6147"
+ },
+ "bukhari:6185": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6185"
+ },
+ "bukhari:6191": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6191"
+ },
+ "bukhari:6241": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6241"
+ },
+ "bukhari:6244": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6244"
+ },
+ "bukhari:6247": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6247"
+ },
+ "bukhari:626": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:626"
+ },
+ "bukhari:6281": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6281"
+ },
+ "bukhari:6287": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6287"
+ },
+ "bukhari:63": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:63"
+ },
+ "bukhari:6307": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6307"
+ },
+ "bukhari:631": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:631"
+ },
+ "bukhari:6314": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6314"
+ },
+ "bukhari:6319": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6319"
+ },
+ "bukhari:6361": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6361"
+ },
+ "bukhari:6372": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6372"
+ },
+ "bukhari:6444": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6444"
+ },
+ "bukhari:6451": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6451"
+ },
+ "bukhari:6452": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6452"
+ },
+ "bukhari:6456": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6456"
+ },
+ "bukhari:6458": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6458"
+ },
+ "bukhari:6459": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6459"
+ },
+ "bukhari:6509": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6509"
+ },
+ "bukhari:6510": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6510"
+ },
+ "bukhari:6617": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6617"
+ },
+ "bukhari:665": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:665"
+ },
+ "bukhari:6651": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6651"
+ },
+ "bukhari:6709": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6709"
+ },
+ "bukhari:676": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:676"
+ },
+ "bukhari:6780": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6780"
+ },
+ "bukhari:68": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:68"
+ },
+ "bukhari:680": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:680"
+ },
+ "bukhari:6823": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6823"
+ },
+ "bukhari:687": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:687"
+ },
+ "bukhari:6897": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:6897"
+ },
+ "bukhari:698": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:698"
+ },
+ "bukhari:707": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:707"
+ },
+ "bukhari:708": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:708"
+ },
+ "bukhari:7231": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:7231"
+ },
+ "bukhari:7236": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:7236"
+ },
+ "bukhari:730": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:730"
+ },
+ "bukhari:7333": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:7333"
+ },
+ "bukhari:7347": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:7347"
+ },
+ "bukhari:7391": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:7391"
+ },
+ "bukhari:7394": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:7394"
+ },
+ "bukhari:7448": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:7448"
+ },
+ "bukhari:7480": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:7480"
+ },
+ "bukhari:752": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:752"
+ },
+ "bukhari:754": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:754"
+ },
+ "bukhari:77": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:77"
+ },
+ "bukhari:771": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:771"
+ },
+ "bukhari:807": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:807"
+ },
+ "bukhari:851": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:851"
+ },
+ "bukhari:918": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:918"
+ },
+ "bukhari:933": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:933"
+ },
+ "bukhari:949": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:949"
+ },
+ "bukhari:95": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:95"
+ },
+ "bukhari:953": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:953"
+ },
+ "bukhari:994": {
+  "score": 0,
+  "ref": null,
+  "old": "bukhari:994"
+ },
+ "muslim:1055": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:470a"
+ },
+ "muslim:1090": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:486"
+ },
+ "muslim:1199": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:537a"
+ },
+ "muslim:1213": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:543b"
+ },
+ "muslim:1238": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:556a"
+ },
+ "muslim:1256": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:565"
+ },
+ "muslim:1354": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "muslim:1448": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:640a"
+ },
+ "muslim:1462": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:647a"
+ },
+ "muslim:1525": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:670a"
+ },
+ "muslim:1562": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:681"
+ },
+ "muslim:1565": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:683"
+ },
+ "muslim:1717": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:736a"
+ },
+ "muslim:1723": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:738a"
+ },
+ "muslim:1728": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:739"
+ },
+ "muslim:1732": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:743a"
+ },
+ "muslim:1788": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:763a"
+ },
+ "muslim:1827": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:782a"
+ },
+ "muslim:1852": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:793e"
+ },
+ "muslim:1949": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:843a"
+ },
+ "muslim:2005": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:867a"
+ },
+ "muslim:2064": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:892d"
+ },
+ "muslim:2076": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:895c"
+ },
+ "muslim:2083": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:898"
+ },
+ "muslim:2084": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:899a"
+ },
+ "muslim:2086": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:899c"
+ },
+ "muslim:2108": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:906c"
+ },
+ "muslim:2137": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:924"
+ },
+ "muslim:2255": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:974a"
+ },
+ "muslim:2256": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:974b"
+ },
+ "muslim:2259": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:976b"
+ },
+ "muslim:2351": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:1017a"
+ },
+ "muslim:2369": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:1025b"
+ },
+ "muslim:2424": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:1053a"
+ },
+ "muslim:2427": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:1055"
+ },
+ "muslim:2491": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:1077"
+ },
+ "muslim:2533": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:1090"
+ },
+ "muslim:2570": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:1104a"
+ },
+ "muslim:2750": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:1162e"
+ },
+ "muslim:2818": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:1187a"
+ },
+ "muslim:321": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:121"
+ },
+ "muslim:3403": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:1401"
+ },
+ "muslim:3679": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:1474b"
+ },
+ "muslim:4100": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:715o"
+ },
+ "muslim:411": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:162a"
+ },
+ "muslim:4113": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:1602"
+ },
+ "muslim:4157": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:1619a"
+ },
+ "muslim:4215": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:1628g"
+ },
+ "muslim:4306": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:1659a"
+ },
+ "muslim:4521": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "muslim:461": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:186a"
+ },
+ "muslim:4612": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:1775a"
+ },
+ "muslim:4619": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:1777"
+ },
+ "muslim:4620": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:1778"
+ },
+ "muslim:4639": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:1787"
+ },
+ "muslim:4640": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:1788"
+ },
+ "muslim:4678": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:1807a"
+ },
+ "muslim:4847": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:1872a"
+ },
+ "muslim:4856": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:1875a"
+ },
+ "muslim:4915": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:1901"
+ },
+ "muslim:4962": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:1928a"
+ },
+ "muslim:5034": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:1945a"
+ },
+ "muslim:5238": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2009a"
+ },
+ "muslim:5269": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2022a"
+ },
+ "muslim:5286": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2028a"
+ },
+ "muslim:5297": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2032b"
+ },
+ "muslim:5312": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2037"
+ },
+ "muslim:5325": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2041a"
+ },
+ "muslim:5331": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2044a"
+ },
+ "muslim:5332": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2044b"
+ },
+ "muslim:5349": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2050"
+ },
+ "muslim:5352": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2052a"
+ },
+ "muslim:5355": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2052d"
+ },
+ "muslim:5356": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2053a"
+ },
+ "muslim:5362": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2055a"
+ },
+ "muslim:5380": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2064a"
+ },
+ "muslim:5427": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2075a"
+ },
+ "muslim:5441": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2079b"
+ },
+ "muslim:5443": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2080b"
+ },
+ "muslim:5447": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2082b"
+ },
+ "muslim:5473": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2091a"
+ },
+ "muslim:5504": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2100a"
+ },
+ "muslim:5553": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2118"
+ },
+ "muslim:5556": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "muslim:5558": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2119e"
+ },
+ "muslim:5612": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2144a"
+ },
+ "muslim:5663": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2168a"
+ },
+ "muslim:5705": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2190a"
+ },
+ "muslim:5714": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2192a"
+ },
+ "muslim:5719": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2194"
+ },
+ "muslim:5743": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2205b"
+ },
+ "muslim:5761": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2213"
+ },
+ "muslim:5802": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2223c"
+ },
+ "muslim:5835": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2234a"
+ },
+ "muslim:5885": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "muslim:5888": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2256a"
+ },
+ "muslim:591": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:253b"
+ },
+ "muslim:5948": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:1392b"
+ },
+ "muslim:6015": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "muslim:6016": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2309e"
+ },
+ "muslim:6018": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2311a"
+ },
+ "muslim:6026": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2316"
+ },
+ "muslim:6033": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2321a"
+ },
+ "muslim:6035": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2322"
+ },
+ "muslim:6042": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2324"
+ },
+ "muslim:6043": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2325"
+ },
+ "muslim:6044": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2326"
+ },
+ "muslim:6045": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2327a"
+ },
+ "muslim:6067": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2338a"
+ },
+ "muslim:6077": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2341e"
+ },
+ "muslim:6089": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2347a"
+ },
+ "muslim:6128": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2363"
+ },
+ "muslim:617": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:268b"
+ },
+ "muslim:6230": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2410a"
+ },
+ "muslim:6257": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2421b"
+ },
+ "muslim:6268": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2428a"
+ },
+ "muslim:6278": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2435b"
+ },
+ "muslim:6280": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2435d"
+ },
+ "muslim:6285": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2439a"
+ },
+ "muslim:6287": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2440a"
+ },
+ "muslim:6290": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2442a"
+ },
+ "muslim:6297": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2444e"
+ },
+ "muslim:6348": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2468a"
+ },
+ "muslim:6364": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2475b"
+ },
+ "muslim:6378": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2482a"
+ },
+ "muslim:6396": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2491"
+ },
+ "muslim:6406": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2498"
+ },
+ "muslim:6418": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2509a"
+ },
+ "muslim:6604": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2595a"
+ },
+ "muslim:661": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:285"
+ },
+ "muslim:662": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:286a"
+ },
+ "muslim:6627": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2603"
+ },
+ "muslim:684": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:297a"
+ },
+ "muslim:6887": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2711"
+ },
+ "muslim:6913": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2726a"
+ },
+ "muslim:692": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:300"
+ },
+ "muslim:693": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:301"
+ },
+ "muslim:732": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:321d"
+ },
+ "muslim:7509": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2493b"
+ },
+ "muslim:7512": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "muslim:7521": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:2009c"
+ },
+ "muslim:774": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:342"
+ },
+ "muslim:816": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:367a"
+ },
+ "muslim:826": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:373"
+ },
+ "muslim:849": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:384"
+ },
+ "muslim:936": {
+  "score": 0,
+  "ref": null,
+  "old": "muslim:418a"
+ },
+ "shamail:1": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:106": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:113": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:115": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:116": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:12": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:129": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:132": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:136": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:137": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:14": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:140": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:146": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:155": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:158": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:161": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:164": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:165": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:174": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:178": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:192": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:193": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:196": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:197": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:199": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:205": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:211": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:217": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:218": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:219": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:221": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:223": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:230": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:231": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:232": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:233": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:234": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:235": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:237": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:238": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:240": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:246": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:251": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:252": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:255": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:258": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:26": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:266": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:271": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:298": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:310": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:312": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:313": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:317": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:32": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:321": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:324": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:329": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:330": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:333": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:335": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:336": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:339": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:341": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:342": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:343": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:344": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:346": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:35": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:358": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:359": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:362": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:37": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:370": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:371": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:373": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:40": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:50": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:56": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:6": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:60": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:7": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:91": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ },
+ "shamail:96": {
+  "score": 0,
+  "ref": null,
+  "old": ""
+ }
+}
