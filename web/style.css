@@ -87,6 +87,9 @@ p, li { text-wrap: pretty; overflow-wrap: break-word; }
 #menu a:hover { color: var(--link); text-decoration: underline; }
 #menu a[aria-current] { color: var(--link); font-weight: 650; }
 #menu .start { border-block-end: 1px solid var(--rule); padding-block-end: 0.75rem; margin-block-end: 0.75rem; }
+#menu h2 { font: 650 1.0625rem/1.4 var(--font-ui); margin-block: 0.25rem; }
+#menu ul + h2 { margin-block-start: 1rem; }
+#menu .start + h2 { margin-block-start: 0.25rem; }
 #settings { width: min(19rem, 100% - 2.5rem); }
 #settings fieldset { border: 0; padding: 0; margin: 0 0 1rem; display: flex; flex-wrap: wrap; gap: 0.5rem; }
 #settings fieldset:last-child { margin: 0; }
@@ -155,6 +158,13 @@ article h3 { font-size: 1.3125rem; margin-block: 2.25rem 0.35rem; }
 article section > ul > li { padding-block: 1.05rem; border-block-start: 1px solid var(--rule); }
 article section > ul > li:first-child { border: 0; padding-block-start: 0; }
 article section > p + p { margin-block-start: 1rem; }
+.block p + .chapters { margin-block-start: 1.75rem; }
+
+/* Reflections: flowing prose, a little more air than the chapters */
+.reflection blockquote { margin: 2rem 0 2.25rem; padding-block: 1.5rem; border-block: 1px solid var(--rule); font-size: 1.4375rem; line-height: 1.55; text-wrap: pretty; }
+.reflection blockquote .cite { font-size: 0.7em; }
+.reflection article section > p + p { margin-block-start: 1.2rem; }
+.reflection article h2 { margin-block: 3.75rem 1.1rem; }
 .items { counter-reset: n; margin-block-start: 2.5rem; }
 .items > li { counter-increment: n; display: grid; grid-template-columns: 3.25rem minmax(0, 1fr); padding-block: 1.75rem; border-block-start: 1px solid var(--rule); }
 .items > li::before { content: counter(n); font: 500 1.75rem/1.3 var(--font-read); color: var(--link); }

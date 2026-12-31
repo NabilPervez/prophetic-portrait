@@ -69,7 +69,7 @@
       touch = e.pointerType === "touch";
       if (open && !card.contains(e.target) && !e.target.closest(".cite")) hide();
     });
-    $$(".cite").forEach((a) => {
+    $$(".cite[data-id]").forEach((a) => {
       a.addEventListener("pointerenter", (e) => { if (e.pointerType !== "touch") later(() => show(a), open ? 220 : 140); });
       a.addEventListener("pointerleave", (e) => { if (e.pointerType !== "touch") later(hide, 260); });
       a.addEventListener("focus", () => { if (a.matches(":focus-visible") && dismissed !== a) show(a); dismissed = null; });
@@ -100,7 +100,12 @@
       release();
       const below = $$("[data-reveal]").filter((el) => el.getBoundingClientRect().top > innerHeight * 0.94);
       gsap.set(below, { opacity: 0, y: 18 });
-      ScrollTrigger.batch(below, { start: "top 94%", once: true, onEnter: (els) => gsap.to(els, { opacity: 1, y: 0, duration: 0.55, stagger: 0.06, ease: "power2.out", overwrite: true, clearProps: "opacity,transform" }) });
+      ScrollTrigger.batch(below, { start: "top 94%", once: true, onEnter: (all) => {
+        /* After a jump, show what was skipped at once, so the passage on screen never waits its turn. */
+        const els = all.filter((el) => el.getBoundingClientRect().bottom > 0);
+        gsap.set(all.filter((el) => !els.includes(el)), { clearProps: "opacity,transform", overwrite: true });
+        gsap.to(els, { opacity: 1, y: 0, duration: 0.55, stagger: 0.06, ease: "power2.out", overwrite: true, clearProps: "opacity,transform" });
+      } });
       /* Keyboard users never land on something still hidden. */
       const reach = (e) => { const el = e.target.closest?.("[data-reveal]"); if (el) gsap.set(el, { clearProps: "opacity,transform", overwrite: true }); };
       document.addEventListener("focusin", reach);

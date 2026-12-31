@@ -14,6 +14,7 @@ corpus = json.loads(Path("data/corpus.json").read_text(encoding="utf-8"))
 ids = set()
 for p in Path("portrait").glob("*.md"):
     if p.stem not in ("PORTRAIT", "START-HERE"): ids |= set(re.findall(ID, p.read_text(encoding="utf-8")))
+for p in Path("reflections").glob("*.md"): ids |= set(re.findall(ID, p.read_text(encoding="utf-8")))
 
 book, sections = {}, {}
 for src in ("bukhari", "muslim"):

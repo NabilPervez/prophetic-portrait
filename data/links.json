@@ -161,6 +161,12 @@
   "number": "303",
   "old": ""
  },
+ "adab:308": {
+  "score": 1.0,
+  "path": "adab/14#49",
+  "number": "307",
+  "old": ""
+ },
  "adab:322": {
   "score": 1.0,
   "path": "adab:321",
@@ -261,6 +267,12 @@
   "score": 1.0,
   "path": "adab:571",
   "number": "571",
+  "old": ""
+ },
+ "adab:579": {
+  "score": 1.0,
+  "path": "adab:577",
+  "number": "577",
   "old": ""
  },
  "adab:612": {
@@ -612,6 +624,13 @@
   "old": "bukhari:2093",
   "book": "Sales and Trade"
  },
+ "bukhari:2097": {
+  "score": 1.0,
+  "path": "bukhari:2097",
+  "number": "2097",
+  "old": "bukhari:2097",
+  "book": "Sales and Trade"
+ },
  "bukhari:2105": {
   "score": 0.989,
   "path": "bukhari:2105",
@@ -639,6 +658,13 @@
   "number": "2235",
   "old": "bukhari:2235",
   "book": "Sales and Trade"
+ },
+ "bukhari:2262": {
+  "score": 1.0,
+  "path": "bukhari:2262",
+  "number": "2262",
+  "old": "bukhari:2262",
+  "book": "Hiring"
  },
  "bukhari:2309": {
   "score": 0.996,
@@ -731,6 +757,20 @@
   "old": "bukhari:2614",
   "book": "Gifts"
  },
+ "bukhari:2618": {
+  "score": 1.0,
+  "path": "bukhari:2618",
+  "number": "2618",
+  "old": "bukhari:2618",
+  "book": "Gifts"
+ },
+ "bukhari:2627": {
+  "score": 1.0,
+  "path": "bukhari:2627",
+  "number": "2627",
+  "old": "bukhari:2627",
+  "book": "Gifts"
+ },
  "bukhari:2650": {
   "score": 1.0,
   "path": "bukhari:2650",
@@ -792,6 +832,13 @@
   "path": "bukhari:2861",
   "number": "2861",
   "old": "bukhari:2861",
+  "book": "Fighting for the Cause of Allah (Jihaad)"
+ },
+ "bukhari:2872": {
+  "score": 0.987,
+  "path": "bukhari:2872",
+  "number": "2872",
+  "old": "bukhari:2872",
   "book": "Fighting for the Cause of Allah (Jihaad)"
  },
  "bukhari:2889": {
@@ -955,6 +1002,13 @@
   "old": "bukhari:3220",
   "book": "Beginning of Creation"
  },
+ "bukhari:3231": {
+  "score": 1.0,
+  "path": "bukhari:3231",
+  "number": "3231",
+  "old": "bukhari:3231",
+  "book": "Beginning of Creation"
+ },
  "bukhari:3317": {
   "score": 1.0,
   "path": "bukhari:3317",
@@ -1109,6 +1163,14 @@
   "old": "bukhari:3752",
   "book": "Companions of the Prophet"
  },
+ "bukhari:3753": {
+  "score": 0.788,
+  "path": "bukhari:3753",
+  "number": "3753",
+  "old": "bukhari:3753",
+  "book": "Companions of the Prophet",
+  "text": "Narrated Ibn Abi Nu'm: `Abdullah bin `Umar was asked about a muhrim (a person in the state of pilgrimage). Shu'bah (a subnarrator) said \"I think killing flies.\" I heard him saying (in reply). \"The people of Iraq are asking about flies while they themselves murdered the son of the daughter of Allah's Messenger (\ufdfa). The Prophet (\ufdfa) said, 'They (i.e. Hasan and Husain) are my two sweet basils in this world.' \""
+ },
  "bukhari:3759": {
   "score": 1.0,
   "path": "bukhari:3759",
@@ -1142,6 +1204,13 @@
   "path": "bukhari:3917",
   "number": "3917",
   "old": "bukhari:3917",
+  "book": "Merits of the Helpers in Madinah (Ansaar)"
+ },
+ "bukhari:3926": {
+  "score": 0.995,
+  "path": "bukhari:3926",
+  "number": "3926",
+  "old": "bukhari:3926",
   "book": "Merits of the Helpers in Madinah (Ansaar)"
  },
  "bukhari:3944": {
@@ -1401,6 +1470,13 @@
   "path": "bukhari:4913",
   "number": "4913",
   "old": "bukhari:4913",
+  "book": "Prophetic Commentary on the Qur'an (Tafseer of the Prophet (pbuh))"
+ },
+ "bukhari:4950": {
+  "score": 0.982,
+  "path": "bukhari:4950",
+  "number": "4950",
+  "old": "bukhari:4950",
   "book": "Prophetic Commentary on the Qur'an (Tafseer of the Prophet (pbuh))"
  },
  "bukhari:5017": {
@@ -1802,6 +1878,13 @@
   "old": "bukhari:5996",
   "book": "Good Manners and Form (Al-Adab)"
  },
+ "bukhari:5997": {
+  "score": 1.0,
+  "path": "bukhari:5997",
+  "number": "5997",
+  "old": "bukhari:5997",
+  "book": "Good Manners and Form (Al-Adab)"
+ },
  "bukhari:6003": {
   "score": 1.0,
   "path": "bukhari:6003",
@@ -2017,6 +2100,13 @@
   "path": "bukhari:6361",
   "number": "6361",
   "old": "bukhari:6361",
+  "book": "Invocations"
+ },
+ "bukhari:6363": {
+  "score": 1.0,
+  "path": "bukhari:6363",
+  "number": "6363",
+  "old": "bukhari:6363",
   "book": "Invocations"
  },
  "bukhari:6372": {
@@ -2613,6 +2703,13 @@
   "number": "121",
   "old": "muslim:121",
   "book": "The Book of Faith"
+ },
+ "muslim:3275": {
+  "score": 1.0,
+  "path": "muslim:1342",
+  "number": "1342",
+  "old": "muslim:1342",
+  "book": "The Book of Pilgrimage"
  },
  "muslim:3403": {
   "score": 1.0,
@@ -3286,6 +3383,13 @@
   "old": "muslim:301",
   "book": "The Book of Menstruation"
  },
+ "muslim:7145": {
+  "score": 1.0,
+  "path": "muslim:2832",
+  "number": "2832",
+  "old": "muslim:2832",
+  "book": "The Book of Paradise, its Description, its Bounties and its Inhabitants"
+ },
  "muslim:732": {
   "score": 1.0,
   "path": "muslim:321d",
@@ -3804,6 +3908,12 @@
   "score": 1.0,
   "path": "shamail:388",
   "number": "388",
+  "old": ""
+ },
+ "shamail:397": {
+  "score": 1.0,
+  "path": "shamail:412",
+  "number": "412",
   "old": ""
  },
  "shamail:40": {
