@@ -12,6 +12,8 @@ Shama'il and Al-Adab Al-Mufrad contain some weak narrations, and this data carri
 
 ## The website
 
+The site reads as one book: a contents page, an opening, seventeen numbered chapters and a few closing pages. Each chapter opens with its reflection, divided into numbered sub-chapters, and ends with the plain cited list from `portrait/`. The order is set by `CHAPTERS` in `build_site.py`.
+
 The site is live at https://prophetic-portrait.netlify.app. It is built into `site/`: open `site/index.html`, or serve that folder with any static host. Rest on a citation to read the full hadith. Every citation links to sunnah.com.
 
 - `match_links.py` finds each cited hadith on sunnah.com by its wording and saves the exact address in `data/links.json`.

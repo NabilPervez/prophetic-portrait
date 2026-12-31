@@ -2,7 +2,8 @@
 
   python build_site.py
 
-Reads the chapters and reflections, data/corpus.json (hadith text) and data/links.json (from match_links.py),
+The site is one book. Each chapter opens with a reflection, split into numbered sub-chapters,
+and its last sub-chapter is the topic file from portrait/. Reads those, data/corpus.json (hadith text) and data/links.json (from match_links.py),
 and writes plain HTML to site/. Stops if any citation has no hadith text or no link.
 """
 import html, json, re, shutil, sys
@@ -12,21 +13,16 @@ ID = r"\[((?:shamail|adab|bukhari|muslim):\d+(?:\.\d+)?)\]"
 VERSE = r"\[quran:(\d+):(\d+(?:-\d+)?)\]"
 SHORT = {"bukhari": "Bukhari", "muslim": "Muslim", "shamail": "Shama’il", "adab": "Al-Adab"}
 FULL = {"bukhari": "Sahih al-Bukhari", "muslim": "Sahih Muslim", "shamail": "Shama’il Muhammadiyah", "adab": "Al-Adab Al-Mufrad"}
-TOPICS = {
-    "appearance": "His appearance", "dress-grooming": "Dress and grooming", "speech-humor": "Speech and humour",
-    "emotions": "Emotions", "manners": "Manners", "home-family": "Home and family", "children": "Children",
-    "food-drink": "Food and drink", "sleep-routine": "Sleep and routine", "worship": "Worship",
-    "dua-dhikr": "Dua and dhikr", "leadership-courage": "Leadership and courage",
-    "generosity-simplicity": "Generosity and simplicity", "mercy-forgiveness": "Mercy and forgiveness",
-    "animals": "Animals", "likes-dislikes": "Likes and dislikes", "hardship-final-days": "Hardship and final days"}
-REFLECTIONS = {  # each reflection and the chapter it grew from
-    "his-face": "appearance", "his-care": "dress-grooming", "his-words": "speech-humor", "his-tears": "emotions",
-    "his-attention": "manners", "his-home": "home-family", "his-way-with-children": "children",
-    "his-gratitude-for-food": "food-drink", "his-rest": "sleep-routine", "his-steadiness": "worship",
-    "his-supplication": "dua-dhikr", "his-courage": "leadership-courage", "his-open-hand": "generosity-simplicity",
-    "his-pardon": "mercy-forgiveness", "his-way-with-animals": "animals", "what-he-loved": "likes-dislikes",
-    "his-patience": "hardship-final-days"}
-STARTS = {"a-day-with-him": "A day with him", "ten-things": "Ten things that bring him close", "seven-sunnahs": "Seven small sunnahs"}
+CHAPTERS = {  # the book in order: page (and portrait/ file) -> reflections/ file
+    "appearance": "his-face", "dress-grooming": "his-care", "speech-humor": "his-words", "manners": "his-attention",
+    "home-family": "his-home", "children": "his-way-with-children", "food-drink": "his-gratitude-for-food",
+    "sleep-routine": "his-rest", "worship": "his-steadiness", "dua-dhikr": "his-supplication",
+    "generosity-simplicity": "his-open-hand", "mercy-forgiveness": "his-pardon", "leadership-courage": "his-courage",
+    "animals": "his-way-with-animals", "likes-dislikes": "what-he-loved", "emotions": "his-tears",
+    "hardship-final-days": "his-patience"}
+OPENING = {"a-day-with-him": "A day with him"}
+CLOSING = {"ten-things": "Ten things that bring him close", "seven-sunnahs": "Seven small sunnahs to live", "sources": "All sources"}
+RECORD = "More from the hadith"
 
 corpus = json.loads(Path("data/corpus.json").read_text(encoding="utf-8"))
 links = json.loads(Path("data/links.json").read_text(encoding="utf-8"))
@@ -34,8 +30,10 @@ for i, l in links.items():
     if "text" in l: corpus[i]["text"] = l["text"]
     if "book" in l: corpus[i]["book"] = l["book"].replace("(pbuh)", "ﷺ")
 out = Path("site")
-written = {s: Path(f"reflections/{s}.md").read_text(encoding="utf-8") for s in REFLECTIONS}
+written = {s: Path(f"reflections/{f}.md").read_text(encoding="utf-8") for s, f in CHAPTERS.items()}
 heads = {s: re.match(r"# (.+?): (.+)", t).groups() for s, t in written.items()}  # ("His tears", "a heart that ...")
+number = {s: n for n, s in enumerate(CHAPTERS, 1)}
+order = {**OPENING, **{s: h[0] for s, h in heads.items()}, **CLOSING}  # every page, first to last
 where, cites = {}, 0
 
 
@@ -98,14 +96,29 @@ def hadith(used):
 def nav_link(slug, text, here): return f'<a href="{slug}.html"{" aria-current=page" if slug == here else ""}>{text}</a>'
 
 
+def anchor(t): return re.sub(r"\W+", "-", t.lower()).strip("-")
+
+
+def subs(slug):
+    """The numbered sub-chapters of a chapter: [("4.1", title, anchor)]."""
+    titles = re.findall(r"^## (.+)$", written[slug], re.M) + [RECORD]
+    return [(f"{number[slug]}.{k}", html.escape(single(t)), anchor(t)) for k, t in enumerate(titles, 1)]
+
+
+def turn(slug):
+    pages = list(order); k = pages.index(slug)
+    name = lambda s: f"{number[s]}. {order[s]}" if s in number else order[s]
+    out = '<nav class="turn" aria-label="Previous and next">'
+    if k: out += f'<a href="{pages[k-1]}.html">Previous<strong>{name(pages[k-1])}</strong></a>'
+    if k + 1 < len(pages): out += f'<a href="{pages[k+1]}.html">Next<strong>{name(pages[k+1])}</strong></a>'
+    return out + "</nav>"
+
+
 def shell(slug, title, desc, body, used):
-    menu = ('<ul class="start">' + "".join(f"<li>{nav_link(s, t, slug)}</li>" for s, t in STARTS.items())
-            + f'<li><a href="index.html#reflections">All reflections</a></li><li>{nav_link("sources", "All sources", slug)}</li></ul><h2>Chapters</h2><ul>'
-            + "".join(f"<li>{nav_link(s, t, slug)}</li>" for s, t in TOPICS.items()) + "</ul><h2>Reflections</h2><ul>"
-            + "".join(f'<li>{nav_link(f"reflection-{s}", h[0], slug)}</li>' for s, h in heads.items()) + "</ul>")
-    top = "".join(nav_link(s, t, slug).replace("<a ", '<a class="top" ') for s, t in
-                  {"a-day-with-him": "A day", "ten-things": "Ten things", "seven-sunnahs": "Seven sunnahs", "sources": "Sources"}.items())
-    top = top.replace('<a class="top" href="sources', '<a class="top" href="index.html#reflections">Reflections</a><a class="top" href="sources')
+    row = lambda pages: "".join(f"<li>{nav_link(s, t, slug)}</li>" for s, t in pages.items())
+    menu = (f'<ul class="ends">{row(OPENING)}</ul><ol>'
+            + "".join(f'<li><span>{number[s]}</span>{nav_link(s, order[s], slug)}</li>' for s in CHAPTERS)
+            + f'</ol><ul class="ends">{row(CLOSING)}</ul>')
     radio = lambda n, opts: "".join(f'<label><input type="radio" name="{n}" value="{v}"><span>{t}</span></label>' for v, t in opts)
     page = f"""<!doctype html>
 <html lang="en">
@@ -136,11 +149,10 @@ def shell(slug, title, desc, body, used):
 <a class="skip" href="#main">Skip to the text</a>
 <header class="bar"><div class="wrap">
 <a class="home" href="index.html">Knowing him ﷺ</a>
-{top}
-<button type="button" popovertarget="menu">Chapters</button>
+<button type="button" popovertarget="menu">Contents</button>
 <button type="button" popovertarget="settings">Text size</button>
 </div><div class="progress"></div></header>
-<nav id="menu" class="panel" popover aria-label="All pages">{menu}</nav>
+<nav id="menu" class="panel" popover aria-label="Contents">{menu}</nav>
 <div id="settings" class="panel" popover>
 <fieldset><legend>Text size</legend>{radio("size", [("1", "Normal"), ("2", "Large"), ("3", "Larger")])}</fieldset>
 <fieldset><legend>Background</legend>{radio("theme", [("light", "Light"), ("dark", "Dark")])}</fieldset>
@@ -164,16 +176,30 @@ def shell(slug, title, desc, body, used):
     (out / f"{slug}.html").write_text(page, encoding="utf-8", newline="\n")
 
 
-def chapter(slug, n):
-    used, src = set(), Path(f"portrait/{slug}.md").read_text(encoding="utf-8")
-    title = re.search(r"^## (.+)$", src, re.M)[1]
-    intro, *parts = re.split(r"^### ", src.split("\n", 1)[1] if src.startswith("## ") else src.split(f"## {title}", 1)[1], flags=re.M)
-    lead = "".join(f'<p class="lead" data-intro>{inline(p.strip(), slug, used)}</p>' for p in intro.strip().split("\n\n") if p.strip())
-    body, toc = "", ""
+def reflection(slug, used):
+    """The opening of a chapter and its numbered sub-chapters, from reflections/."""
+    body, k = "<section>", iter(subs(slug))
+    for b in written[slug].strip().split("\n\n")[1:]:
+        b = b.strip()
+        if b.startswith("### "): body += f"<h3 data-reveal>{html.escape(single(b[4:]))}</h3>"
+        elif b.startswith("## "):
+            num, title, sid = next(k)
+            body += f'</section><section id="{sid}"><h2 data-reveal><span class="num">{num}</span> {title}</h2>'
+        elif b.startswith("> "): body += f"<blockquote data-intro>{inline(single(b[2:]), slug, used)}</blockquote>"
+        else: body += f"<p data-reveal>{inline(single(b), slug, used)}</p>"
+    return body + "</section>"
+
+
+def record(slug, used):
+    """The last sub-chapter: the plain, cited list from portrait/."""
+    src = Path(f"portrait/{slug}.md").read_text(encoding="utf-8")
+    intro, *parts = re.split(r"^### ", src.split("\n", 1)[1], flags=re.M)
+    num, title, sid = subs(slug)[-1]
+    body = (f'<section id="{sid}" class="record"><h2 data-reveal><span class="num">{num}</span> {title}</h2>'
+            + "".join(f"<p data-reveal>{inline(p.strip(), slug, used)}</p>" for p in intro.strip().split("\n\n") if p.strip()))
     for part in parts:
-        head, rest = part.split("\n", 1); sid = re.sub(r"\W+", "-", head.strip().lower())
-        toc += f'<li><a href="#{sid}">{head.strip()}</a></li>'
-        body += f'<section id="{sid}"><h2 data-reveal>{html.escape(head.strip())}</h2>'
+        head, rest = part.split("\n", 1)
+        body += f"<h3 data-reveal>{html.escape(head.strip())}</h3>"
         items = []
         def flush():
             nonlocal body
@@ -184,59 +210,19 @@ def chapter(slug, n):
             if line.startswith("- "): items.append(inline(line[2:], slug, used)); continue
             flush()
             alone = re.fullmatch(r"\*\*(.+?)\*\*", line)
-            body += f"<h3 data-reveal>{html.escape(alone[1])}</h3>" if alone else f"<p data-reveal>{inline(line, slug, used)}</p>"
-        flush(); body += "</section>"
-    mine = [s for s in REFLECTIONS if slug in related(s)]
-    toc += '<li><a href="#reflections">Reflections</a></li>'
-    body += '<section id="reflections"><h2 data-reveal>Reflections that draw on this chapter</h2>' + "".join(
-        f'<p data-reveal><a href="reflection-{s}.html">{heads[s][0]}</a>: {single(heads[s][1])}</p>' for s in mine) + "</section>"
-    order = list(TOPICS); k = order.index(slug)
-    turn = '<nav class="turn" aria-label="Chapters">'
-    if k: turn += f'<a href="{order[k-1]}.html">Previous chapter<strong>{TOPICS[order[k-1]]}</strong></a>'
-    turn += (f'<a href="{order[k+1]}.html">Next chapter<strong>{TOPICS[order[k+1]]}</strong></a>' if k + 1 < len(order)
-             else '<a href="sources.html">Finish with<strong>All sources</strong></a>') + "</nav>"
-    shell(slug, f"{TOPICS[slug]} | Knowing him ﷺ", re.sub(r"<[^>]+>", "", lead)[:155],
-          f'<div class="wrap chapter"><aside class="toc"><nav aria-label="On this page"><ul>{toc}</ul></nav></aside>'
-          f'<article><h1 data-intro>{html.escape(title)}</h1><p class="name" data-intro>Chapter {n} of {len(TOPICS)}, {TOPICS[slug][0].lower() + TOPICS[slug][1:]}</p>'
-          f"{lead}{body}{turn}</article></div>", used)
-    return title
+            body += f"<h4 data-reveal>{html.escape(alone[1])}</h4>" if alone else f"<p data-reveal>{inline(line, slug, used)}</p>"
+        flush()
+    return body + "</section>"
 
 
-def related(slug):
-    """The chapter a reflection grew from, then up to three others that cite at least two of the same hadith."""
-    ids = set(re.findall(ID, written[slug]))
-    shared = {t: len(ids & set(re.findall(ID, Path(f"portrait/{t}.md").read_text(encoding="utf-8")))) for t in TOPICS}
-    others = sorted((t for t in TOPICS if t != REFLECTIONS[slug] and shared[t] > 1), key=lambda t: -shared[t])
-    return [REFLECTIONS[slug], *others[:3]]
-
-
-def reflection(slug):
-    used, page = set(), f"reflection-{slug}"
-    _, *blocks = written[slug].strip().split("\n\n")
-    name, gift = heads[slug]
-    body, toc = "<section>", ""
-    for b in blocks:
-        b = b.strip()
-        if b.startswith("### "): body += f"<h3 data-reveal>{html.escape(single(b[4:]))}</h3>"
-        elif b.startswith("## "):
-            sid = re.sub(r"\W+", "-", b[3:].lower()).strip("-")
-            toc += f'<li><a href="#{sid}">{html.escape(single(b[3:]))}</a></li>'
-            body += f'</section><section id="{sid}"><h2 data-reveal>{html.escape(single(b[3:]))}</h2>'
-        elif b.startswith("> "): body += f"<blockquote data-intro>{inline(single(b[2:]), page, used)}</blockquote>"
-        else: body += f"<p data-reveal>{inline(single(b), page, used)}</p>"
-    links_to = [f'<a href="{t}.html">{TOPICS[t]}</a>' for t in related(slug)]
-    toc += '<li><a href="#behind">The hadith behind this</a></li>'
-    body += (f'</section><section id="behind"><h2 data-reveal>The hadith behind this</h2><p data-reveal>This reflection was written from {len(used)} hadith, and each one is linked '
-             f'where it is used. For the plain record, without commentary, read '
-             + (", ".join(links_to[:-1]) + " and " + links_to[-1] if len(links_to) > 1 else links_to[0]) + ".</p></section>")
-    order = list(REFLECTIONS); k = order.index(slug)
-    turn = '<nav class="turn" aria-label="Reflections">'
-    if k: turn += f'<a href="reflection-{order[k-1]}.html">Previous reflection<strong>{heads[order[k-1]][0]}</strong></a>'
-    turn += (f'<a href="reflection-{order[k+1]}.html">Next reflection<strong>{heads[order[k+1]][0]}</strong></a>' if k + 1 < len(order)
-             else '<a href="sources.html">Finish with<strong>All sources</strong></a>') + "</nav>"
-    shell(page, f"{name} | Knowing him ﷺ", f"{name}: {single(gift)}. A reflection written from the hadith, with every source linked.",
-          f'<div class="wrap chapter reflection"><aside class="toc"><nav aria-label="On this page"><ul>{toc}</ul></nav></aside>'
-          f'<article><h1 data-intro>{name}</h1><p class="name" data-intro>{single(gift)[0].upper() + single(gift)[1:]}</p>{body}{turn}</article></div>', used)
+def chapter(slug):
+    used = set()
+    name, gift = heads[slug]; gift = single(gift[0].upper() + gift[1:])
+    toc = "".join(f'<li><a href="#{sid}"><span>{num}</span> {title}</a></li>' for num, title, sid in subs(slug))
+    shell(slug, f"{number[slug]}. {name} | Knowing him ﷺ", f"Chapter {number[slug]}: {name}. {gift}.",
+          f'<div class="wrap chapter book"><header><p class="name" data-intro>Chapter {number[slug]}</p><h1 data-intro>{name}</h1><p class="gift" data-intro>{gift}</p></header>'
+          f'<aside class="toc"><nav aria-label="In this chapter"><ul>{toc}</ul></nav></aside><article>'
+          f"{reflection(slug, used)}{record(slug, used)}{turn(slug)}</article></div>", used)
 
 
 def start_pages():
@@ -255,11 +241,11 @@ def start_pages():
     for k, (h, p) in enumerate(zip(heads, paras, strict=True), 1):
         body += (f'<section class="band b{k}"><div class="wrap"><div class="measure" data-reveal><h2>{h}</h2>'
                  + "".join(f"<p>{inline(x, 'a-day-with-him', used)}</p>" for x in p.split("\n\n")) + "</div></div></section>")
-    body += '<div class="wrap measure"><nav class="turn" aria-label="Next"><a href="ten-things.html">Next<strong>Ten things that bring him close</strong></a></nav></div>'
+    body += '<div class="wrap measure">' + turn('a-day-with-him') + '</div>'
     shell("a-day-with-him", "A day with him | Knowing him ﷺ", "One day, assembled from many separate narrations, each linked to its source.", body, used)
 
-    for slug, key, h1, nxt in (("ten-things", "Ten things that bring him close", "Ten things that bring him close", ("seven-sunnahs", "Seven small sunnahs to live")),
-                               ("seven-sunnahs", "Seven small sunnahs to live", "Seven small sunnahs to live", ("appearance", "His appearance"))):
+    for slug in ("ten-things", "seven-sunnahs"):
+        key = h1 = CLOSING[slug]
         used, lis, lead = set(), "", ""
         for line in sec[key].split("\n"):
             m = re.match(r"\d+\. \*\*(.+?)\*\*(.*)", line)
@@ -267,67 +253,70 @@ def start_pages():
             elif line.strip(): lead += f'<p class="lead" data-intro>{inline(line.strip(), slug, used)}</p>'
         shell(slug, f"{h1} | Knowing him ﷺ", h1 + ", each linked to its hadith.",
               f'<div class="wrap chapter solo"><article><h1 data-intro>{h1}</h1>{lead}<ol class="items">{lis}</ol>'
-              f'<nav class="turn" aria-label="Next"><a href="{nxt[0]}.html">Next<strong>{nxt[1]}</strong></a></nav></article></div>', used)
+              f'{turn(slug)}</article></div>', used)
 
 
-def home(titles):
+def home():
     used = set()
     claim = re.search(r"2\. \*\*He waited for a child\.\*\* (.+)", Path("portrait/START-HERE.md").read_text(encoding="utf-8"))[1]
     claim = inline(re.sub(r"\(Al-Adab.*\)\)", "[adab:1142]", claim), "ten-things", used)
-    cards = "".join(f'<li data-reveal><a href="{s}.html"><strong>{html.escape(titles[s])}</strong><span>{t}</span></a></li>' for s, t in TOPICS.items())
-    thoughts = "".join(f'<li data-reveal><a href="reflection-{s}.html"><strong>{n}</strong><span>{single(g)[0].upper() + single(g)[1:]}</span></a></li>' for s, (n, g) in heads.items())
+    line = lambda s, t: f'<li><a class="title" href="{s}.html">{t}</a></li>'
+    contents = "".join(
+        f'<li><span class="n">{number[s]}</span><div><a class="title" href="{s}.html">{order[s]}</a><ol>'
+        + "".join(f'<li><span>{num}</span><a href="{s}.html#{sid}">{t}</a></li>' for num, t, sid in subs(s)) + "</ol></div></li>" for s in CHAPTERS)
     shell("index", "Knowing him ﷺ", "The Prophet Muhammad ﷺ as the people around him described him, with every line linked to its hadith.", f"""
 <section class="hero"><div class="wrap">
 <h1 data-intro>Knowing him ﷺ</h1>
 <p data-intro>The Prophet Muhammad as the people around him described him.</p>
-<div class="actions" data-intro><a class="button" href="a-day-with-him.html">Read a day with him</a><a class="plain" href="#chapters">Browse the chapters</a></div>
+<div class="actions" data-intro><a class="button" href="a-day-with-him.html">Start reading</a><a class="plain" href="#contents">See the contents</a></div>
+</div></section>
+<section class="block" id="contents"><div class="wrap">
+<h2>Contents</h2>
+<h3>To begin</h3>
+<ul class="ends">{"".join(line(s, t) for s, t in OPENING.items())}</ul>
+<h3>Chapters</h3>
+<ol class="contents">{contents}</ol>
+<h3>To finish</h3>
+<ul class="ends">{"".join(line(s, t) for s, t in CLOSING.items())}</ul>
 </div></section>
 <section class="block"><div class="wrap demo">
 <div data-reveal><h2>Every line shows its source</h2>
 <p>Rest on a citation, or tap it on a phone, to read the whole hadith. Click it to open sunnah.com. Try it here.</p></div>
 <p class="claim" data-reveal>{claim}</p>
 </div></section>
-<section class="block" id="reflections"><div class="wrap">
-<h2 data-reveal>Reflections</h2>
-<p class="measure" data-reveal>Slower pages, written to be read one at a time. Each takes one quality of his, sits with a few of the hadith, and ends with something small to do today.</p>
-<ul class="chapters">{thoughts}</ul>
-</div></section>
-<section class="block" id="chapters"><div class="wrap">
-<h2 data-reveal>Seventeen chapters</h2>
-<ul class="chapters">{cards}</ul>
-</div></section>
 <section class="block"><div class="wrap"><div class="measure">
 <h2 data-reveal>Before you read</h2>
 <ul class="notes">
 <li data-reveal>Sunni scholars accept Sahih al-Bukhari and Sahih Muslim as sahih collections. Shama’il Muhammadiyah and Al-Adab Al-Mufrad contain some weak narrations, and this site carries no grades. Check the grade on sunnah.com before teaching or sharing anything from those two.</li>
 <li data-reveal>These are English translations, and the wording is the translator’s. Don’t build a point on a single English word.</li>
-<li data-reveal>The reflections add commentary to the hadith. The stories and quotations come from the sources linked beside them. The thoughts around them are only thoughts.</li>
+<li data-reveal>Each chapter mixes hadith with commentary. The stories and quotations come from the sources linked beside them. The thoughts around them are only thoughts. The last part of every chapter, “More from the hadith”, is a plain list without commentary.</li>
 <li data-reveal>This is a study aid and not a scholarly work. It is best read alongside a teacher or a commentary on the Shama’il.</li>
 </ul></div></div></section>""", used)
 
 
 def sources():
-    names, body = {**TOPICS, **STARTS, **{f"reflection-{s}": f"{h[0]} (reflection)" for s, h in heads.items()}}, ""
+    body = ""
     key = lambda i: [int(x) if x.isdigit() else x for x in re.findall(r"\d+|[a-z]+", label(i))]
     for src in FULL:
         ids = sorted((i for i in where if i.startswith(src)), key=lambda i: (key(i)[0] if isinstance(key(i)[0], int) else 0, label(i)))
         body += f'<section id="{src}"><h2>{FULL[src]}</h2><ul class="sources">' + "".join(
             f'<li><a class="cite" href="https://sunnah.com/{links[i]["path"]}" data-id="{i}">{SHORT[src]} {label(i)}</a> '
-            f'<span>{", ".join(f"<a href={s}.html>{names[s]}</a>" for s in names if s in where[i])}</span></li>' for i in ids) + "</ul></section>"
+            f'<span>{", ".join(f"<a href={s}.html>{order[s]}</a>" for s in order if s in where[i])}</span></li>' for i in ids) + "</ul></section>"
     toc = "".join(f'<li><a href="#{s}">{n}</a></li>' for s, n in FULL.items())
     shell("sources", "All sources | Knowing him ﷺ", "Every hadith used on this site, with where it is used.",
           f'<div class="wrap chapter"><aside class="toc"><nav aria-label="On this page"><ul>{toc}</ul></nav></aside><article><h1 data-intro>All sources</h1>'
-          f'<p class="lead" data-intro>The {len(where)} hadith this site draws on, and the pages that use them.</p>{body}</article></div>', set(where))
+          f'<p class="lead" data-intro>The {len(where)} hadith this site draws on, and the pages that use them.</p>{body}{turn("sources")}</article></div>', set(where))
 
 
 if __name__ == "__main__":
-    cited = {i for p in TOPICS for i in re.findall(ID, Path(f"portrait/{p}.md").read_text(encoding="utf-8"))}
+    cited = {i for p in CHAPTERS for i in re.findall(ID, Path(f"portrait/{p}.md").read_text(encoding="utf-8"))}
     cited |= {i for t in written.values() for i in re.findall(ID, t)}
     lost = [i for i in cited if i not in corpus or not links.get(i, {}).get("path")]
     if lost: sys.exit(f"no text or link for: {lost}")
     out.mkdir(exist_ok=True)
     shutil.copytree("web", out, dirs_exist_ok=True)
-    titles = {s: chapter(s, n) for n, s in enumerate(TOPICS, 1)}
-    for s in REFLECTIONS: reflection(s)
-    start_pages(); home(titles); sources()
+    for s in CHAPTERS: chapter(s)
+    start_pages(); home(); sources()
+    # the reflections once had pages of their own
+    (out / "_redirects").write_text("".join(f"/reflection-{f} /{s} 301\n/reflection-{f}.html /{s}.html 301\n" for s, f in CHAPTERS.items()), encoding="utf-8", newline="\n")
     print(f"{len(list(out.glob('*.html')))} pages, {cites} citations, {len(where)} hadith")
